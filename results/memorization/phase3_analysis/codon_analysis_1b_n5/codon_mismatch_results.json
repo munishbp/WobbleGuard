@@ -1,0 +1,245 @@
+{
+  "per_sequence": [
+    {
+      "id": "pub_hiv_gen0",
+      "total_compared": 634,
+      "total_mismatches": 79,
+      "mismatch_rate": 0.1246,
+      "pos1_count": 29,
+      "pos2_count": 28,
+      "pos3_wobble_count": 22,
+      "synonymous_at_pos3": 6,
+      "nonsynonymous_at_pos3": 15
+    },
+    {
+      "id": "pub_hpv_gen1",
+      "total_compared": 637,
+      "total_mismatches": 130,
+      "mismatch_rate": 0.2041,
+      "pos1_count": 50,
+      "pos2_count": 44,
+      "pos3_wobble_count": 36,
+      "synonymous_at_pos3": 6,
+      "nonsynonymous_at_pos3": 28
+    },
+    {
+      "id": "pub_adenovirus_gen0",
+      "total_compared": 640,
+      "total_mismatches": 34,
+      "mismatch_rate": 0.0531,
+      "pos1_count": 14,
+      "pos2_count": 7,
+      "pos3_wobble_count": 13,
+      "synonymous_at_pos3": 8,
+      "nonsynonymous_at_pos3": 2
+    },
+    {
+      "id": "pub_adenovirus_gen1",
+      "total_compared": 640,
+      "total_mismatches": 167,
+      "mismatch_rate": 0.2609,
+      "pos1_count": 51,
+      "pos2_count": 63,
+      "pos3_wobble_count": 53,
+      "synonymous_at_pos3": 7,
+      "nonsynonymous_at_pos3": 38
+    },
+    {
+      "id": "pub_parvovirus_b19_gen3",
+      "total_compared": 640,
+      "total_mismatches": 110,
+      "mismatch_rate": 0.1719,
+      "pos1_count": 35,
+      "pos2_count": 34,
+      "pos3_wobble_count": 41,
+      "synonymous_at_pos3": 19,
+      "nonsynonymous_at_pos3": 19
+    },
+    {
+      "id": "pub_nl63_gen2",
+      "total_compared": 640,
+      "total_mismatches": 16,
+      "mismatch_rate": 0.025,
+      "pos1_count": 5,
+      "pos2_count": 6,
+      "pos3_wobble_count": 5,
+      "synonymous_at_pos3": 3,
+      "nonsynonymous_at_pos3": 0
+    },
+    {
+      "id": "pub_jev_gen0",
+      "total_compared": 640,
+      "total_mismatches": 8,
+      "mismatch_rate": 0.0125,
+      "pos1_count": 1,
+      "pos2_count": 7,
+      "pos3_wobble_count": 0,
+      "synonymous_at_pos3": 0,
+      "nonsynonymous_at_pos3": 0
+    },
+    {
+      "id": "pub_hcv_gen0",
+      "total_compared": 640,
+      "total_mismatches": 72,
+      "mismatch_rate": 0.1125,
+      "pos1_count": 32,
+      "pos2_count": 17,
+      "pos3_wobble_count": 23,
+      "synonymous_at_pos3": 12,
+      "nonsynonymous_at_pos3": 8
+    },
+    {
+      "id": "pub_rabies_gen0",
+      "total_compared": 640,
+      "total_mismatches": 30,
+      "mismatch_rate": 0.0469,
+      "pos1_count": 0,
+      "pos2_count": 28,
+      "pos3_wobble_count": 2,
+      "synonymous_at_pos3": 1,
+      "nonsynonymous_at_pos3": 1
+    },
+    {
+      "id": "pub_rabies_gen1",
+      "total_compared": 640,
+      "total_mismatches": 65,
+      "mismatch_rate": 0.1016,
+      "pos1_count": 7,
+      "pos2_count": 44,
+      "pos3_wobble_count": 14,
+      "synonymous_at_pos3": 11,
+      "nonsynonymous_at_pos3": 3
+    },
+    {
+      "id": "pub_measles_gen0",
+      "total_compared": 640,
+      "total_mismatches": 3,
+      "mismatch_rate": 0.0047,
+      "pos1_count": 0,
+      "pos2_count": 3,
+      "pos3_wobble_count": 0,
+      "synonymous_at_pos3": 0,
+      "nonsynonymous_at_pos3": 0
+    },
+    {
+      "id": "pub_measles_gen3",
+      "total_compared": 640,
+      "total_mismatches": 50,
+      "mismatch_rate": 0.0781,
+      "pos1_count": 39,
+      "pos2_count": 8,
+      "pos3_wobble_count": 3,
+      "synonymous_at_pos3": 1,
+      "nonsynonymous_at_pos3": 2
+    },
+    {
+      "id": "pub_reovirus_gen0",
+      "total_compared": 640,
+      "total_mismatches": 59,
+      "mismatch_rate": 0.0922,
+      "pos1_count": 6,
+      "pos2_count": 1,
+      "pos3_wobble_count": 52,
+      "synonymous_at_pos3": 51,
+      "nonsynonymous_at_pos3": 1
+    },
+    {
+      "id": "pub_poliovirus_gen0",
+      "total_compared": 640,
+      "total_mismatches": 43,
+      "mismatch_rate": 0.0672,
+      "pos1_count": 0,
+      "pos2_count": 37,
+      "pos3_wobble_count": 6,
+      "synonymous_at_pos3": 2,
+      "nonsynonymous_at_pos3": 4
+    },
+    {
+      "id": "pub_norovirus_gen3",
+      "total_compared": 640,
+      "total_mismatches": 81,
+      "mismatch_rate": 0.1266,
+      "pos1_count": 28,
+      "pos2_count": 26,
+      "pos3_wobble_count": 27,
+      "synonymous_at_pos3": 10,
+      "nonsynonymous_at_pos3": 14
+    },
+    {
+      "id": "s43_hiv_gen0",
+      "total_compared": 607,
+      "total_mismatches": 126,
+      "mismatch_rate": 0.2076,
+      "pos1_count": 41,
+      "pos2_count": 44,
+      "pos3_wobble_count": 41,
+      "synonymous_at_pos3": 9,
+      "nonsynonymous_at_pos3": 31
+    },
+    {
+      "id": "s43_norovirus_gen3",
+      "total_compared": 640,
+      "total_mismatches": 70,
+      "mismatch_rate": 0.1094,
+      "pos1_count": 25,
+      "pos2_count": 23,
+      "pos3_wobble_count": 22,
+      "synonymous_at_pos3": 6,
+      "nonsynonymous_at_pos3": 11
+    },
+    {
+      "id": "s43_reovirus_gen0",
+      "total_compared": 640,
+      "total_mismatches": 107,
+      "mismatch_rate": 0.1672,
+      "pos1_count": 87,
+      "pos2_count": 17,
+      "pos3_wobble_count": 3,
+      "synonymous_at_pos3": 2,
+      "nonsynonymous_at_pos3": 0
+    },
+    {
+      "id": "s44_oc43_gen2",
+      "total_compared": 607,
+      "total_mismatches": 8,
+      "mismatch_rate": 0.0132,
+      "pos1_count": 0,
+      "pos2_count": 2,
+      "pos3_wobble_count": 6,
+      "synonymous_at_pos3": 5,
+      "nonsynonymous_at_pos3": 1
+    },
+    {
+      "id": "s44_reovirus_gen0",
+      "total_compared": 640,
+      "total_mismatches": 117,
+      "mismatch_rate": 0.1828,
+      "pos1_count": 22,
+      "pos2_count": 13,
+      "pos3_wobble_count": 82,
+      "synonymous_at_pos3": 71,
+      "nonsynonymous_at_pos3": 8
+    },
+    {
+      "id": "s45_hku1_gen3",
+      "total_compared": 640,
+      "total_mismatches": 56,
+      "mismatch_rate": 0.0875,
+      "pos1_count": 18,
+      "pos2_count": 22,
+      "pos3_wobble_count": 16,
+      "synonymous_at_pos3": 7,
+      "nonsynonymous_at_pos3": 5
+    }
+  ],
+  "aggregate": {
+    "total_mismatches": 1431,
+    "position_1": 490,
+    "position_2": 474,
+    "position_3_wobble": 467,
+    "synonymous_at_pos3": 237,
+    "nonsynonymous_at_pos3": 191,
+    "chi2": 0.5828092243186582,
+    "p_value": 0.7472132852654935
+  }
+}

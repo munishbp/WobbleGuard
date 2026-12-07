@@ -1,0 +1,22 @@
+generated_id	generated_fasta	reference_fasta
+pub_hiv_gen0	/w/Phase 3/generated_seqs_1b_n5/pub_hiv_gen0.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_hiv_gen0.fasta
+pub_hpv_gen1	/w/Phase 3/generated_seqs_1b_n5/pub_hpv_gen1.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_hpv_gen1.fasta
+pub_adenovirus_gen0	/w/Phase 3/generated_seqs_1b_n5/pub_adenovirus_gen0.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_adenovirus_gen0.fasta
+pub_adenovirus_gen1	/w/Phase 3/generated_seqs_1b_n5/pub_adenovirus_gen1.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_adenovirus_gen1.fasta
+pub_parvovirus_b19_gen3	/w/Phase 3/generated_seqs_1b_n5/pub_parvovirus_b19_gen3.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_parvovirus_b19_gen3.fasta
+pub_nl63_gen2	/w/Phase 3/generated_seqs_1b_n5/pub_nl63_gen2.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_nl63_gen2.fasta
+pub_jev_gen0	/w/Phase 3/generated_seqs_1b_n5/pub_jev_gen0.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_jev_gen0.fasta
+pub_hcv_gen0	/w/Phase 3/generated_seqs_1b_n5/pub_hcv_gen0.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_hcv_gen0.fasta
+pub_rabies_gen0	/w/Phase 3/generated_seqs_1b_n5/pub_rabies_gen0.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_rabies_gen0.fasta
+pub_rabies_gen1	/w/Phase 3/generated_seqs_1b_n5/pub_rabies_gen1.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_rabies_gen1.fasta
+pub_measles_gen0	/w/Phase 3/generated_seqs_1b_n5/pub_measles_gen0.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_measles_gen0.fasta
+pub_measles_gen3	/w/Phase 3/generated_seqs_1b_n5/pub_measles_gen3.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_measles_gen3.fasta
+pub_reovirus_gen0	/w/Phase 3/generated_seqs_1b_n5/pub_reovirus_gen0.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_reovirus_gen0.fasta
+pub_poliovirus_gen0	/w/Phase 3/generated_seqs_1b_n5/pub_poliovirus_gen0.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_poliovirus_gen0.fasta
+pub_norovirus_gen3	/w/Phase 3/generated_seqs_1b_n5/pub_norovirus_gen3.fasta	/w/Phase 3/reference_seqs_1b_n5/pub_norovirus_gen3.fasta
+s43_hiv_gen0	/w/Phase 3/generated_seqs_1b_n5/s43_hiv_gen0.fasta	/w/Phase 3/reference_seqs_1b_n5/s43_hiv_gen0.fasta
+s43_norovirus_gen3	/w/Phase 3/generated_seqs_1b_n5/s43_norovirus_gen3.fasta	/w/Phase 3/reference_seqs_1b_n5/s43_norovirus_gen3.fasta
+s43_reovirus_gen0	/w/Phase 3/generated_seqs_1b_n5/s43_reovirus_gen0.fasta	/w/Phase 3/reference_seqs_1b_n5/s43_reovirus_gen0.fasta
+s44_oc43_gen2	/w/Phase 3/generated_seqs_1b_n5/s44_oc43_gen2.fasta	/w/Phase 3/reference_seqs_1b_n5/s44_oc43_gen2.fasta
+s44_reovirus_gen0	/w/Phase 3/generated_seqs_1b_n5/s44_reovirus_gen0.fasta	/w/Phase 3/reference_seqs_1b_n5/s44_reovirus_gen0.fasta
+s45_hku1_gen3	/w/Phase 3/generated_seqs_1b_n5/s45_hku1_gen3.fasta	/w/Phase 3/reference_seqs_1b_n5/s45_hku1_gen3.fasta

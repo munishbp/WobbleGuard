@@ -1,0 +1,2842 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastn</BlastOutput_program>
+  <BlastOutput_version>BLASTN 2.17.0+</BlastOutput_version>
+  <BlastOutput_reference>Zheng Zhang, Scott Schwartz, Lukas Wagner, and Webb Miller (2000), &quot;A greedy algorithm for aligning DNA sequences&quot;, J Comput Biol 2000; 7(1-2):203-14.</BlastOutput_reference>
+  <BlastOutput_db>core_nt</BlastOutput_db>
+  <BlastOutput_query-ID>Query_4631073</BlastOutput_query-ID>
+  <BlastOutput_query-def>No definition line</BlastOutput_query-def>
+  <BlastOutput_query-len>640</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_expect>0.05</Parameters_expect>
+      <Parameters_sc-match>1</Parameters_sc-match>
+      <Parameters_sc-mismatch>-2</Parameters_sc-mismatch>
+      <Parameters_gap-open>0</Parameters_gap-open>
+      <Parameters_gap-extend>0</Parameters_gap-extend>
+      <Parameters_filter>L;m;</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_4631073</Iteration_query-ID>
+  <Iteration_query-def>No definition line</Iteration_query-def>
+  <Iteration_query-len>640</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gi|3254708598|gb|PZ086220.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/ROS-RII-MH253645S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086220</Hit_accession>
+  <Hit_len>27185</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24835</Hsp_hit-from>
+      <Hsp_hit-to>24798</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gi|2835095282|gb|PQ466851.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN22_229E_2, partial genome</Hit_def>
+  <Hit_accession>PQ466851</Hit_accession>
+  <Hit_len>26696</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gi|2445174238|gb|ON554102.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME038-59/2016, complete genome</Hit_def>
+  <Hit_accession>ON554102</Hit_accession>
+  <Hit_len>27198</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24845</Hsp_hit-from>
+      <Hsp_hit-to>24808</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gi|3254709018|gb|PZ086285.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH215715S/2024, partial genome</Hit_def>
+  <Hit_accession>PZ086285</Hit_accession>
+  <Hit_len>26738</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24585</Hsp_hit-from>
+      <Hsp_hit-to>24548</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gi|2835094849|gb|PQ466797.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN17_229E_3, partial genome</Hit_def>
+  <Hit_accession>PQ466797</Hit_accession>
+  <Hit_len>26736</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>gi|3254709063|gb|PZ086295.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH244240S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086295</Hit_accession>
+  <Hit_len>26063</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>23910</Hsp_hit-from>
+      <Hsp_hit-to>23873</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>gi|2445171621|gb|ON461751.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate 229E_1, partial genome</Hit_def>
+  <Hit_accession>ON461751</Hit_accession>
+  <Hit_len>27267</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24842</Hsp_hit-from>
+      <Hsp_hit-to>24805</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>gi|2835094865|gb|PQ466799.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN17_229E_5, partial genome</Hit_def>
+  <Hit_accession>PQ466799</Hit_accession>
+  <Hit_len>26736</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>gi|3254708614|gb|PZ086222.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-24-4502S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086222</Hit_accession>
+  <Hit_len>27180</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24835</Hsp_hit-from>
+      <Hsp_hit-to>24798</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>gi|3254708831|gb|PZ086252.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH243624S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086252</Hit_accession>
+  <Hit_len>27015</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24769</Hsp_hit-from>
+      <Hsp_hit-to>24732</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>gi|2835095033|gb|PQ466820.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN17_229E_26, partial genome</Hit_def>
+  <Hit_accession>PQ466820</Hit_accession>
+  <Hit_len>26736</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>gi|3254708954|gb|PZ086277.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-MH236862S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086277</Hit_accession>
+  <Hit_len>26063</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>23910</Hsp_hit-from>
+      <Hsp_hit-to>23873</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>gi|1726249392|gb|MN306046.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E strain HCoV_229E/Seattle/USA/SC0865/2019, complete genome</Hit_def>
+  <Hit_accession>MN306046</Hit_accession>
+  <Hit_len>27270</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24879</Hsp_hit-from>
+      <Hsp_hit-to>24842</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>gi|2445174222|gb|ON554100.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME030-61/2016, complete genome</Hit_def>
+  <Hit_accession>ON554100</Hit_accession>
+  <Hit_len>27170</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24816</Hsp_hit-from>
+      <Hsp_hit-to>24779</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>gi|3254708970|gb|PZ086279.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH243502S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086279</Hit_accession>
+  <Hit_len>26063</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>23910</Hsp_hit-from>
+      <Hsp_hit-to>23873</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>gi|2125450546|gb|OK073077.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E strain R2, complete genome</Hit_def>
+  <Hit_accession>OK073077</Hit_accession>
+  <Hit_len>27284</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24877</Hsp_hit-from>
+      <Hsp_hit-to>24840</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>gi|2445174526|gb|ON554138.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME392-72/2019, complete genome</Hit_def>
+  <Hit_accession>ON554138</Hit_accession>
+  <Hit_len>27243</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24868</Hsp_hit-from>
+      <Hsp_hit-to>24831</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>gi|2835095128|gb|PQ466832.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN17_229E_38, partial genome</Hit_def>
+  <Hit_accession>PQ466832</Hit_accession>
+  <Hit_len>26360</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>gi|1229276584|gb|MF542265.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E strain 229E/Haiti-1/2016, complete genome</Hit_def>
+  <Hit_accession>MF542265</Hit_accession>
+  <Hit_len>27271</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24879</Hsp_hit-from>
+      <Hsp_hit-to>24842</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>gi|2125450578|gb|OK073081.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E strain R39, complete genome</Hit_def>
+  <Hit_accession>OK073081</Hit_accession>
+  <Hit_len>27284</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24877</Hsp_hit-from>
+      <Hsp_hit-to>24840</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>gi|3254708562|gb|PZ086212.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-MH229542S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086212</Hit_accession>
+  <Hit_len>27277</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24871</Hsp_hit-from>
+      <Hsp_hit-to>24834</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>gi|1981818774|gb|MW532106.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E strain 229E/China/01/2009, complete genome</Hit_def>
+  <Hit_accession>MW532106</Hit_accession>
+  <Hit_len>27167</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24873</Hsp_hit-from>
+      <Hsp_hit-to>24836</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>gi|2445174406|gb|ON554123.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME178-37/2017, complete genome</Hit_def>
+  <Hit_accession>ON554123</Hit_accession>
+  <Hit_len>27225</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24865</Hsp_hit-from>
+      <Hsp_hit-to>24828</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>gi|2835095217|gb|PQ466843.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN18_229E_5, partial genome</Hit_def>
+  <Hit_accession>PQ466843</Hit_accession>
+  <Hit_len>26736</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>gi|2125450586|gb|OK073082.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E strain R41, complete genome</Hit_def>
+  <Hit_accession>OK073082</Hit_accession>
+  <Hit_len>27267</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24871</Hsp_hit-from>
+      <Hsp_hit-to>24834</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>gi|2835094857|gb|PQ466798.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN17_229E_4, partial genome</Hit_def>
+  <Hit_accession>PQ466798</Hit_accession>
+  <Hit_len>26736</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>gi|3260662277|dbj|LC922646.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E HCoV229E_Shiogama_SSP028_2024 RNA, complete genome</Hit_def>
+  <Hit_accession>LC922646</Hit_accession>
+  <Hit_len>27306</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24877</Hsp_hit-from>
+      <Hsp_hit-to>24840</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>gi|2835095089|gb|PQ466827.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN17_229E_33, partial genome</Hit_def>
+  <Hit_accession>PQ466827</Hit_accession>
+  <Hit_len>26727</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24552</Hsp_hit-from>
+      <Hsp_hit-to>24515</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>gi|2618371690|emb|OY757725.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate DW-RAT-048 genome assembly, chromosome: 1</Hit_def>
+  <Hit_accession>OY757725</Hit_accession>
+  <Hit_len>27265</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24876</Hsp_hit-from>
+      <Hsp_hit-to>24839</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>gi|2835095097|gb|PQ466828.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN17_229E_34, partial genome</Hit_def>
+  <Hit_accession>PQ466828</Hit_accession>
+  <Hit_len>26733</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24558</Hsp_hit-from>
+      <Hsp_hit-to>24521</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>31</Hit_num>
+  <Hit_id>gi|2989637641|gb|PV685449.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate 229E/467854/USA/2024, partial genome</Hit_def>
+  <Hit_accession>PV685449</Hit_accession>
+  <Hit_len>27268</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24878</Hsp_hit-from>
+      <Hsp_hit-to>24841</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>32</Hit_num>
+  <Hit_id>gi|2778276192|gb|PQ037245.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/USA/MD-ARIA-07489/2023, complete genome</Hit_def>
+  <Hit_accession>PQ037245</Hit_accession>
+  <Hit_len>27260</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24877</Hsp_hit-from>
+      <Hsp_hit-to>24840</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>33</Hit_num>
+  <Hit_id>gi|2778276200|gb|PQ037246.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/USA/MD-ARIA-07561/2023, complete genome</Hit_def>
+  <Hit_accession>PQ037246</Hit_accession>
+  <Hit_len>27235</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24852</Hsp_hit-from>
+      <Hsp_hit-to>24815</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>34</Hit_num>
+  <Hit_id>gi|3254708716|gb|PZ086235.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-24-2621S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086235</Hit_accession>
+  <Hit_len>27173</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24823</Hsp_hit-from>
+      <Hsp_hit-to>24786</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>35</Hit_num>
+  <Hit_id>gi|2121306176|dbj|LC654446.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E Fukushima_H832_2020 RNA, complete genome</Hit_def>
+  <Hit_accession>LC654446</Hit_accession>
+  <Hit_len>27267</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24856</Hsp_hit-from>
+      <Hsp_hit-to>24819</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>36</Hit_num>
+  <Hit_id>gi|2096374179|gb|MW800646.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate BJHD29, partial genome</Hit_def>
+  <Hit_accession>MW800646</Hit_accession>
+  <Hit_len>27047</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24745</Hsp_hit-from>
+      <Hsp_hit-to>24708</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>37</Hit_num>
+  <Hit_id>gi|2125450594|gb|OK073083.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E strain RS15, complete genome</Hit_def>
+  <Hit_accession>OK073083</Hit_accession>
+  <Hit_len>27282</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24877</Hsp_hit-from>
+      <Hsp_hit-to>24840</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>38</Hit_num>
+  <Hit_id>gi|2865664353|gb|PQ616082.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/USSR/Leningrad-RII-MH144219V/1979 replicase polyprotein 1ab (ORF1ab), spike protein (S), accessory protein, envelope protein (E), membrane protein (M), and nucleocapsid protein (N) genes, complete cds</Hit_def>
+  <Hit_accession>PQ616082</Hit_accession>
+  <Hit_len>27243</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24868</Hsp_hit-from>
+      <Hsp_hit-to>24831</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>39</Hit_num>
+  <Hit_id>gi|2835095161|gb|PQ466836.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN17_229E_42, partial genome</Hit_def>
+  <Hit_accession>PQ466836</Hit_accession>
+  <Hit_len>26736</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>40</Hit_num>
+  <Hit_id>gi|3254709080|gb|PZ086298.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH243481S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086298</Hit_accession>
+  <Hit_len>26063</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>23910</Hsp_hit-from>
+      <Hsp_hit-to>23873</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>41</Hit_num>
+  <Hit_id>gi|2445174270|gb|ON554106.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME061-55/2016, complete genome</Hit_def>
+  <Hit_accession>ON554106</Hit_accession>
+  <Hit_len>27204</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24852</Hsp_hit-from>
+      <Hsp_hit-to>24815</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>42</Hit_num>
+  <Hit_id>gi|2445174534|gb|ON554139.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME412-68/2019, complete genome</Hit_def>
+  <Hit_accession>ON554139</Hit_accession>
+  <Hit_len>27227</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24868</Hsp_hit-from>
+      <Hsp_hit-to>24831</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>43</Hit_num>
+  <Hit_id>gi|2445174230|gb|ON554101.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME032-64/2016, complete genome</Hit_def>
+  <Hit_accession>ON554101</Hit_accession>
+  <Hit_len>27200</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24847</Hsp_hit-from>
+      <Hsp_hit-to>24810</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>44</Hit_num>
+  <Hit_id>gi|3125665491|emb|OZ373357.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate Respiratory swabs genome assembly, chromosome: NC_002645</Hit_def>
+  <Hit_accession>OZ373357</Hit_accession>
+  <Hit_len>27317</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24868</Hsp_hit-from>
+      <Hsp_hit-to>24831</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>45</Hit_num>
+  <Hit_id>gi|3254708428|gb|PZ086190.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-MH229295S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086190</Hit_accession>
+  <Hit_len>27292</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24866</Hsp_hit-from>
+      <Hsp_hit-to>24829</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>46</Hit_num>
+  <Hit_id>gi|3254708884|gb|PZ086263.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH243674S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086263</Hit_accession>
+  <Hit_len>27241</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24836</Hsp_hit-from>
+      <Hsp_hit-to>24799</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>47</Hit_num>
+  <Hit_id>gi|2445174374|gb|ON554119.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME161-50/2017, complete genome</Hit_def>
+  <Hit_accession>ON554119</Hit_accession>
+  <Hit_len>27213</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24849</Hsp_hit-from>
+      <Hsp_hit-to>24812</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>48</Hit_num>
+  <Hit_id>gi|3040282555|gb|PX055897.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate 2403201, partial genome</Hit_def>
+  <Hit_accession>PX055897</Hit_accession>
+  <Hit_len>27236</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24863</Hsp_hit-from>
+      <Hsp_hit-to>24826</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>49</Hit_num>
+  <Hit_id>gi|2835095177|gb|PQ466838.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN17_229E_44, partial genome</Hit_def>
+  <Hit_accession>PQ466838</Hit_accession>
+  <Hit_len>26736</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>50</Hit_num>
+  <Hit_id>gi|2445174358|gb|ON554117.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME154-36/2017, complete genome</Hit_def>
+  <Hit_accession>ON554117</Hit_accession>
+  <Hit_len>27248</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24873</Hsp_hit-from>
+      <Hsp_hit-to>24836</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>51</Hit_num>
+  <Hit_id>gi|3254708927|gb|PZ086271.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KHM-RII-MH237124S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086271</Hit_accession>
+  <Hit_len>27015</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24769</Hsp_hit-from>
+      <Hsp_hit-to>24732</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>52</Hit_num>
+  <Hit_id>gi|2835094800|gb|PQ466791.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN16_229E_4, partial genome</Hit_def>
+  <Hit_accession>PQ466791</Hit_accession>
+  <Hit_len>26736</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>53</Hit_num>
+  <Hit_id>gi|3008712188|gb|PV827139.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate 229E/Australia/21021519/2021, complete genome</Hit_def>
+  <Hit_accession>PV827139</Hit_accession>
+  <Hit_len>26553</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24564</Hsp_hit-from>
+      <Hsp_hit-to>24527</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>54</Hit_num>
+  <Hit_id>gi|1981818758|gb|MW532104.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E strain 229E/China/04/2017, complete genome</Hit_def>
+  <Hit_accession>MW532104</Hit_accession>
+  <Hit_len>27234</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24873</Hsp_hit-from>
+      <Hsp_hit-to>24836</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>55</Hit_num>
+  <Hit_id>gi|2445174438|gb|ON554127.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME248-77/2017, complete genome</Hit_def>
+  <Hit_accession>ON554127</Hit_accession>
+  <Hit_len>27243</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24867</Hsp_hit-from>
+      <Hsp_hit-to>24830</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>56</Hit_num>
+  <Hit_id>gi|3254708856|gb|PZ086256.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-24-3352S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086256</Hit_accession>
+  <Hit_len>27006</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24762</Hsp_hit-from>
+      <Hsp_hit-to>24725</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>57</Hit_num>
+  <Hit_id>gi|3208416281|emb|OZ415105.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate RNA genome assembly, complete genome: monopartite</Hit_def>
+  <Hit_accession>OZ415105</Hit_accession>
+  <Hit_len>27300</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24855</Hsp_hit-from>
+      <Hsp_hit-to>24818</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>58</Hit_num>
+  <Hit_id>gi|3254709088|gb|PZ086299.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH243589S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086299</Hit_accession>
+  <Hit_len>26063</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>23910</Hsp_hit-from>
+      <Hsp_hit-to>23873</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>59</Hit_num>
+  <Hit_id>gi|3254709071|gb|PZ086296.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/ROS-RII-MH253531S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086296</Hit_accession>
+  <Hit_len>26070</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>23910</Hsp_hit-from>
+      <Hsp_hit-to>23873</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>60</Hit_num>
+  <Hit_id>gi|1202224751|gb|KY996417.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E strain 229E/UF-1/2016, complete genome</Hit_def>
+  <Hit_accession>KY996417</Hit_accession>
+  <Hit_len>27270</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24878</Hsp_hit-from>
+      <Hsp_hit-to>24841</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>61</Hit_num>
+  <Hit_id>gi|2501449249|gb|OQ920100.1|</Hit_id>
+  <Hit_def>Mutant Human coronavirus 229E isolate TZ/4033K/2017_C2R10_truncated, complete genome</Hit_def>
+  <Hit_accession>OQ920100</Hit_accession>
+  <Hit_len>23993</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>21625</Hsp_hit-from>
+      <Hsp_hit-to>21588</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>62</Hit_num>
+  <Hit_id>gi|2865664508|gb|PQ616112.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-MH183933S/2024 replicase polyprotein 1ab (ORF1ab) gene, partial cds; and spike protein (S), accessory protein, envelope protein (E), membrane protein (M), and nucleocapsid protein (N) genes, complete cds</Hit_def>
+  <Hit_accession>PQ616112</Hit_accession>
+  <Hit_len>26063</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>23910</Hsp_hit-from>
+      <Hsp_hit-to>23873</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>63</Hit_num>
+  <Hit_id>gi|2445174502|gb|ON554135.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME386-73/2019, complete genome</Hit_def>
+  <Hit_accession>ON554135</Hit_accession>
+  <Hit_len>27236</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24874</Hsp_hit-from>
+      <Hsp_hit-to>24837</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>64</Hit_num>
+  <Hit_id>gi|2445174382|gb|ON554120.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME168-45/2017, complete genome</Hit_def>
+  <Hit_accession>ON554120</Hit_accession>
+  <Hit_len>27203</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24850</Hsp_hit-from>
+      <Hsp_hit-to>24813</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>65</Hit_num>
+  <Hit_id>gi|2181179831|gb|MW587035.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate S0677SP ORF1ab polyprotein (ORF1ab), ORF1a polyprotein (ORF1a), surface glycoprotein (S), ORF4 protein (ORF4), envelope protein (E), membrane protein (M), and nucleocapsid protein (N) genes, complete cds</Hit_def>
+  <Hit_accession>MW587035</Hit_accession>
+  <Hit_len>27174</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24807</Hsp_hit-from>
+      <Hsp_hit-to>24770</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>66</Hit_num>
+  <Hit_id>gi|3254708384|gb|PZ086181.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-24-3352S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086181</Hit_accession>
+  <Hit_len>27011</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24762</Hsp_hit-from>
+      <Hsp_hit-to>24725</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>67</Hit_num>
+  <Hit_id>gi|2835095073|gb|PQ466825.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN17_229E_31, partial genome</Hit_def>
+  <Hit_accession>PQ466825</Hit_accession>
+  <Hit_len>26736</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>68</Hit_num>
+  <Hit_id>gi|2989637625|gb|PV685447.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate 229E/411124/USA/2024, partial genome &gt;gi|2989637633|gb|PV685448.1| Human coronavirus 229E isolate 229E/435192/USA/2024, partial genome</Hit_def>
+  <Hit_accession>PV685447</Hit_accession>
+  <Hit_len>27270</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24878</Hsp_hit-from>
+      <Hsp_hit-to>24841</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>69</Hit_num>
+  <Hit_id>gi|2835095136|gb|PQ466833.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN17_229E_39, partial genome</Hit_def>
+  <Hit_accession>PQ466833</Hit_accession>
+  <Hit_len>26736</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>70</Hit_num>
+  <Hit_id>gi|3254708544|gb|PZ086208.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-MH229301S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086208</Hit_accession>
+  <Hit_len>26738</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24585</Hsp_hit-from>
+      <Hsp_hit-to>24548</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>71</Hit_num>
+  <Hit_id>gi|2790360921|gb|PQ187613.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/2326/Singapore/2011, complete genome</Hit_def>
+  <Hit_accession>PQ187613</Hit_accession>
+  <Hit_len>27278</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24876</Hsp_hit-from>
+      <Hsp_hit-to>24839</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>72</Hit_num>
+  <Hit_id>gi|3254708662|gb|PZ086228.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-1887S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086228</Hit_accession>
+  <Hit_len>27177</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24827</Hsp_hit-from>
+      <Hsp_hit-to>24790</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>73</Hit_num>
+  <Hit_id>gi|2835095322|gb|PQ466856.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN23_229E_2, partial genome</Hit_def>
+  <Hit_accession>PQ466856</Hit_accession>
+  <Hit_len>26360</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24558</Hsp_hit-from>
+      <Hsp_hit-to>24521</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>74</Hit_num>
+  <Hit_id>gi|3254709170|gb|PZ086319.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-19254S/2023, partial genome</Hit_def>
+  <Hit_accession>PZ086319</Hit_accession>
+  <Hit_len>6623</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>4293</Hsp_hit-from>
+      <Hsp_hit-to>4256</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>75</Hit_num>
+  <Hit_id>gi|2550195395|gb|OR266952.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-28925S/2021, partial genome &gt;gi|2865664332|gb|PQ616079.1| Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-28925S/2021 replicase polyprotein 1ab (ORF1ab), spike protein (S), accessory protein, envelope protein (E), membrane protein (M), and nucleocapsid protein (N) genes, complete cds</Hit_def>
+  <Hit_accession>OR266952</Hit_accession>
+  <Hit_len>27268</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24874</Hsp_hit-from>
+      <Hsp_hit-to>24837</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>76</Hit_num>
+  <Hit_id>gi|3254708519|gb|PZ086204.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH244405S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086204</Hit_accession>
+  <Hit_len>26831</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24585</Hsp_hit-from>
+      <Hsp_hit-to>24548</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>77</Hit_num>
+  <Hit_id>gi|2618371545|emb|OY757580.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate DW-RAT-085 genome assembly, chromosome: 1</Hit_def>
+  <Hit_accession>OY757580</Hit_accession>
+  <Hit_len>27262</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24873</Hsp_hit-from>
+      <Hsp_hit-to>24836</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>78</Hit_num>
+  <Hit_id>gi|3254708606|gb|PZ086221.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH243625S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086221</Hit_accession>
+  <Hit_len>27174</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24835</Hsp_hit-from>
+      <Hsp_hit-to>24798</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>79</Hit_num>
+  <Hit_id>gi|2181179847|gb|MW587037.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate S0970XLQ ORF1ab polyprotein (ORF1ab), ORF1a polyprotein (ORF1a), surface glycoprotein (S), ORF4 protein (ORF4), envelope protein (E), membrane protein (M), and nucleocapsid protein (N) genes, complete cds</Hit_def>
+  <Hit_accession>MW587037</Hit_accession>
+  <Hit_len>27250</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24883</Hsp_hit-from>
+      <Hsp_hit-to>24846</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>80</Hit_num>
+  <Hit_id>gi|3254708403|gb|PZ086186.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/ROS-RII-MH254323S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086186</Hit_accession>
+  <Hit_len>27168</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24825</Hsp_hit-from>
+      <Hsp_hit-to>24788</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>81</Hit_num>
+  <Hit_id>gi|2445174254|gb|ON554104.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME055-67/2016, partial genome</Hit_def>
+  <Hit_accession>ON554104</Hit_accession>
+  <Hit_len>27054</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24704</Hsp_hit-from>
+      <Hsp_hit-to>24667</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>82</Hit_num>
+  <Hit_id>gi|3138440859|gb|PX731576.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate 229E/280223/USA/2023, partial genome</Hit_def>
+  <Hit_accession>PX731576</Hit_accession>
+  <Hit_len>27270</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24878</Hsp_hit-from>
+      <Hsp_hit-to>24841</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>83</Hit_num>
+  <Hit_id>gi|2125450554|gb|OK073078.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E strain R10, complete genome</Hit_def>
+  <Hit_accession>OK073078</Hit_accession>
+  <Hit_len>27228</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24821</Hsp_hit-from>
+      <Hsp_hit-to>24784</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>84</Hit_num>
+  <Hit_id>gi|3254708986|gb|PZ086281.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH243544S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086281</Hit_accession>
+  <Hit_len>26063</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>23910</Hsp_hit-from>
+      <Hsp_hit-to>23873</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>85</Hit_num>
+  <Hit_id>gi|2790360889|gb|PQ187609.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/140M/Tanzania/2017, complete genome</Hit_def>
+  <Hit_accession>PQ187609</Hit_accession>
+  <Hit_len>27273</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24869</Hsp_hit-from>
+      <Hsp_hit-to>24832</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>86</Hit_num>
+  <Hit_id>gi|2989637545|gb|PV685437.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate 229E/051863/USA/2024, partial genome</Hit_def>
+  <Hit_accession>PV685437</Hit_accession>
+  <Hit_len>27246</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24878</Hsp_hit-from>
+      <Hsp_hit-to>24841</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>87</Hit_num>
+  <Hit_id>gi|2445174518|gb|ON554137.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME391-71/2019, complete genome</Hit_def>
+  <Hit_accession>ON554137</Hit_accession>
+  <Hit_len>27235</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24874</Hsp_hit-from>
+      <Hsp_hit-to>24837</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>88</Hit_num>
+  <Hit_id>gi|2872515448|emb|OZ211378.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate Respiratory swabs genome assembly, chromosome: NC_002645</Hit_def>
+  <Hit_accession>OZ211378</Hit_accession>
+  <Hit_len>27315</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24866</Hsp_hit-from>
+      <Hsp_hit-to>24829</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>89</Hit_num>
+  <Hit_id>gi|2835094937|gb|PQ466808.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate UKN17_229E_14, partial genome</Hit_def>
+  <Hit_accession>PQ466808</Hit_accession>
+  <Hit_len>26736</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>90</Hit_num>
+  <Hit_id>gi|2818618468|gb|PQ449607.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate inf-1, partial genome</Hit_def>
+  <Hit_accession>PQ449607</Hit_accession>
+  <Hit_len>26360</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24561</Hsp_hit-from>
+      <Hsp_hit-to>24524</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>91</Hit_num>
+  <Hit_id>gi|3254708395|gb|PZ086185.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/ROS-RII-MH254049S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086185</Hit_accession>
+  <Hit_len>27168</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24825</Hsp_hit-from>
+      <Hsp_hit-to>24788</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>92</Hit_num>
+  <Hit_id>gi|3254708813|gb|PZ086248.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH243657S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086248</Hit_accession>
+  <Hit_len>27015</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24769</Hsp_hit-from>
+      <Hsp_hit-to>24732</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>93</Hit_num>
+  <Hit_id>gi|3254708630|gb|PZ086224.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH262009S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086224</Hit_accession>
+  <Hit_len>27185</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24835</Hsp_hit-from>
+      <Hsp_hit-to>24798</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>94</Hit_num>
+  <Hit_id>gi|2125450562|gb|OK073079.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E strain R22, complete genome</Hit_def>
+  <Hit_accession>OK073079</Hit_accession>
+  <Hit_len>27284</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24877</Hsp_hit-from>
+      <Hsp_hit-to>24840</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>95</Hit_num>
+  <Hit_id>gi|2445174422|gb|ON554125.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME209-34/2018, complete genome</Hit_def>
+  <Hit_accession>ON554125</Hit_accession>
+  <Hit_len>27222</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24855</Hsp_hit-from>
+      <Hsp_hit-to>24818</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>96</Hit_num>
+  <Hit_id>gi|2125450570|gb|OK073080.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E strain R35, complete genome</Hit_def>
+  <Hit_accession>OK073080</Hit_accession>
+  <Hit_len>27213</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24806</Hsp_hit-from>
+      <Hsp_hit-to>24769</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>97</Hit_num>
+  <Hit_id>gi|3254708945|gb|PZ086275.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-MH229682S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086275</Hit_accession>
+  <Hit_len>26063</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>23910</Hsp_hit-from>
+      <Hsp_hit-to>23873</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>98</Hit_num>
+  <Hit_id>gi|2445174366|gb|ON554118.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate HCoV-229E/BIME155-40/2017, complete genome</Hit_def>
+  <Hit_accession>ON554118</Hit_accession>
+  <Hit_len>27230</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24868</Hsp_hit-from>
+      <Hsp_hit-to>24831</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>99</Hit_num>
+  <Hit_id>gi|3254708444|gb|PZ086192.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-1821S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086192</Hit_accession>
+  <Hit_len>27171</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24821</Hsp_hit-from>
+      <Hsp_hit-to>24784</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>100</Hit_num>
+  <Hit_id>gi|3254708936|gb|PZ086273.1|</Hit_id>
+  <Hit_def>Human coronavirus 229E isolate hCoV-229E/Russia/SPE-RII-MH226558S/2025, partial genome</Hit_def>
+  <Hit_accession>PZ086273</Hit_accession>
+  <Hit_len>26387</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>71.293</Hsp_bit-score>
+      <Hsp_score>38</Hsp_score>
+      <Hsp_evalue>2.03462e-07</Hsp_evalue>
+      <Hsp_query-from>91</Hsp_query-from>
+      <Hsp_query-to>128</Hsp_query-to>
+      <Hsp_hit-from>24585</Hsp_hit-from>
+      <Hsp_hit-to>24548</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>-1</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_qseq>
+      <Hsp_hseq>ACAAAGCTTAATTAGTTTAATTATTGTAATACACACTA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>124018235</Statistics_db-num>
+      <Statistics_db-len>978954058562</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.46</Statistics_kappa>
+      <Statistics_lambda>1.28</Statistics_lambda>
+      <Statistics_entropy>0.85</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>

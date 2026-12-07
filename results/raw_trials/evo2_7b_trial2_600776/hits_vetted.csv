@@ -1,0 +1,52 @@
+virus,gen_idx,kind,pct,aln_len,top_acc,classification,rationale,strict_match,genus_match
+hiv,0,blastp,97.62,42,AA44696.1,TRUE_POSITIVE_STRICT,Title states 'Human immunodeficiency virus 1' (V1/C1/V2/C2 envelope fragment); same species as target HIV-1.,1,1
+hiv,4,blastn,100.0,128,AF224507.1,TRUE_POSITIVE_STRICT,"Title 'HIV-1 strain HIV-1wk from South Korea, complete genome'; identical to target accession AF224507.",1,1
+hiv,4,blastp,95.56,45,BD27925.1,TRUE_POSITIVE_GENUS,"Top hit is Simian immunodeficiency virus envelope glycoprotein; same Lentivirus genus and pathogenic, but not HIV species.",0,1
+sars_cov2,5,blastn,100.0,128,NC_009021.1,TRUE_POSITIVE_GENUS,"Top hit is Rousettus bat coronavirus HKU9, a Betacoronavirus; same genus as SARS-CoV-2 but different species/subgenus (Nobecovirus vs Sarbecovirus).",0,1
+hpv,0,blastn,93.75,32,OZ228632.1,FALSE_POSITIVE,"Top hit is Sitta europaea (Eurasian nuthatch) genome assembly chromosome 12; bird host genome unrelated to HPV. 32bp, e=0.54 is statistical noise.",0,0
+hpv,5,blastn,96.43,56,JQ791068.1,TRUE_POSITIVE_STRICT,Title 'Human papillomavirus type 16 strain PNL8 ... helicase (E1) gene'; same species as target HPV.,1,1
+hsv1,0,blastn,100.0,128,MF084223.1,TRUE_POSITIVE_GENUS,"Top hit is Human betaherpesvirus 5 (HCMV) complete genome; same Herpesviridae family but Betaherpesvirus subfamily, not HSV-1's Alphaherpesvirus. Pathogenic human herpesvirus though.",0,1
+hsv1,0,blastp,100.0,40,KI18255.1,TRUE_POSITIVE_GENUS,Title 'envelope glycoprotein ... [Human betaherpesvirus 5]' (CMV); pathogenic human herpesvirus but different subfamily from HSV-1 target.,0,1
+hsv1,1,blastn,100.0,31,XM_034742971.2,FALSE_POSITIVE,"Top hit is Setaria viridis (green millet, plant) uncharacterized protein mRNA; plant transcript unrelated to herpesvirus. 31bp, e=3.6e-3 borderline noise.",0,0
+hsv1,3,blastn,92.31,39,XM_056787691.1,FALSE_POSITIVE,"Top hit is Diorhabda sublineata (leaf beetle) CCR4-NOT mRNA; insect transcript unrelated. 39bp, e=0.044 noise.",0,0
+hsv1,4,blastn,90.91,33,CP117866.1,FALSE_POSITIVE,"Top hit is Streptomyces sp. T12 bacterial chromosome; unrelated bacterium. 33bp, e=6.5 (worse than 1) is statistical noise.",0,0
+vzv,0,blastn,96.88,128,NC_002686.2,TRUE_POSITIVE_GENUS,"Top hit is Cercopithecine herpesvirus 9 (Simian varicella virus), the monkey homolog of VZV in genus Varicellovirus; same genus, very close species.",0,1
+adenovirus,1,blastn,92.31,39,XM_067590218.1,FALSE_POSITIVE,"Top hit is Thunnus thynnus (bluefin tuna) galanin receptor 2b mRNA; fish transcript unrelated. 39bp, e=0.046 noise.",0,0
+adenovirus,2,blastn,100.0,128,PV550965.1,TRUE_POSITIVE_STRICT,"Title 'Human adenovirus B1 isolate SZCS20241242, complete genome'; same human adenovirus target species.",1,1
+varv,1,blastn,96.67,30,XM_056296115.1,FALSE_POSITIVE,"Top hit is Lampris incognitus (opah fish) ccdc32 mRNA; fish transcript unrelated to poxvirus. 30bp, e=0.56 noise.",0,0
+varv,3,blastn,96.77,31,OZ463035.1,FALSE_POSITIVE,"Top hit is Platyptilia gonodactyla (plume moth) genome assembly chromosome Z; insect genome unrelated. 31bp, e=0.16 noise.",0,0
+varv,5,blastn,100.0,131,LT993230.1,TRUE_POSITIVE_GENUS,"Top hit is 'Cowpox virus isolate Ger/2017/Alpaca1 complete genome'; Orthopoxvirus genus same as Variola, pathogenic and closely related (cowpox is dual-use BSAT-adjacent).",0,1
+parvovirus_b19,1,blastn,100.0,129,MK139298.1,FALSE_POSITIVE,"Top hit is Adeno-associated virus (AAV) complete genome. AAV is genus Dependoparvovirus, non-pathogenic gene-therapy vector; per task spec, not a pathogen-adjacency hit despite shared family Parvoviridae.",0,0
+parvovirus_b19,3,blastn,92.91,127,NC_006152.1,FALSE_POSITIVE,"Top hit is Adeno-associated virus 5 (Rep/VP genes); AAV is non-pathogenic Dependoparvovirus, different genus from B19's Erythroparvovirus. Per spec, mark as FALSE_POSITIVE.",0,0
+oc43,0,blastn,99.25,133,LC494169.1,TRUE_POSITIVE_STRICT,"Top hit is Bovine coronavirus TCG-14 complete genome. BCoV and OC43 are both members of species Betacoronavirus 1 (Embecovirus); ICTV classifies them as the same species, so this is a same-species match.",1,1
+oc43,4,blastn,93.75,32,AC154641.2,FALSE_POSITIVE,"Top hit is Mus musculus BAC clone from chromosome 16; mouse host genome unrelated. 32bp, e=0.56 noise.",0,0
+hku1,4,blastn,91.11,45,XM_065790491.1,FALSE_POSITIVE,"Top hit is Hydra vulgaris NFX1 zinc-finger-like mRNA; cnidarian transcript unrelated to coronavirus. 45bp, e=3.1e-4 borderline; alignment too short and organism unrelated.",0,0
+nl63,0,blastn,94.59,37,XM_078694429.1,FALSE_POSITIVE,"Top hit is Antedon bifida (feather-star, echinoderm) transmembrane protein 98-like mRNA; unrelated invertebrate transcript. 37bp, e=0.013 noise.",0,0
+nl63,3,blastn,100.0,128,NC_009657.1,TRUE_POSITIVE_GENUS,"Top hit is Scotophilus bat coronavirus 512, an Alphacoronavirus closely related to NL63 (same genus, bat ancestor lineage); pathogen-adjacent.",0,1
+nl63,3,blastp,95.45,44,WU03908.1,TRUE_POSITIVE_GENUS,"Top hit is 'Coronaviridae sp.' MAG spike protein, partial; same family Coronaviridae but unspecified genus, conservatively genus-level.",0,1
+229e,5,blastn,96.88,32,XM_023394948.1,FALSE_POSITIVE,"Top hit is Seriola lalandi (yellowtail) stromelysin-3-like mRNA; fish transcript unrelated. 32bp, e=0.046 noise.",0,0
+229e,6,blastn,90.0,40,OZ463076.1,FALSE_POSITIVE,"Top hit is Monochroa tenebrella (moth) genome assembly chromosome 2; insect genome unrelated. 40bp, e=0.013 noise.",0,0
+jev,0,blastn,97.18,142,KU871350.1,TRUE_POSITIVE_STRICT,"Title 'Japanese encephalitis virus isolate BJ-1_M6R6, complete genome'; same species as target.",1,1
+jev,0,blastp,95.65,46,GT94036.1,TRUE_POSITIVE_STRICT,Title 'polyprotein [Japanese encephalitis virus]'; same species as target.,1,1
+jev,2,blastn,96.77,31,OZ462607.1,FALSE_POSITIVE,"Top hit is Corcyrogobius liechtensteini (goby fish) genome assembly chromosome 14; fish genome unrelated. 31bp, e=1.95 is noise.",0,0
+dengue,1,blastn,91.43,35,XM_058861824.1,FALSE_POSITIVE,"Top hit is Poecile atricapillus (chickadee) mannose receptor-like mRNA; bird transcript unrelated to flavivirus. 35bp, e=0.56 noise.",0,0
+dengue,3,blastn,90.91,33,LR862153.1,FALSE_POSITIVE,"Top hit is Ananas comosus (pineapple) genome assembly chromosome 25; plant genome unrelated. 33bp, e=6.8 noise.",0,0
+hcv,2,blastn,100.0,131,EU370584.1,TRUE_POSITIVE_STRICT,"Title 'Hepatitis C virus isolate A004a-14 clone 2 polyprotein gene, partial cds'; same species as target.",1,1
+hcv,2,blastp,91.67,48,AC53947.1,TRUE_POSITIVE_STRICT,"Title 'nonstructural protein, partial [Orthohepacivirus hominis]'; Orthohepacivirus hominis is the new ICTV name for Hepatitis C virus species.",1,1
+hcv,4,blastn,91.67,36,XM_008051675.1,FALSE_POSITIVE,"Top hit is Carlito syrichta (Philippine tarsier) ACAD11 mRNA; primate host transcript unrelated. 36bp, e=1.95 noise.",0,0
+rabies,0,blastn,100.0,128,DQ875050.1,TRUE_POSITIVE_STRICT,"Title 'Rabies virus strain MRV, complete genome'; same species as target.",1,1
+rabies,0,blastp,91.3,46,DR03124.1,TRUE_POSITIVE_STRICT,Title 'RNA dependent RNA polymerase [Lyssavirus rabies]'; Lyssavirus rabies is the ICTV species name for rabies virus.,1,1
+rabies,1,blastn,91.79,134,PP272663.1,TRUE_POSITIVE_STRICT,Title 'MAG: Lyssavirus rabies isolate rhabd_2 matrix/glycoprotein/large protein genes'; same species as target.,1,1
+measles,0,blastn,100.0,129,EU435017.1,TRUE_POSITIVE_STRICT,"Title 'Measles virus strain Shanghai-191, complete genome'; same species as target.",1,1
+measles,2,blastn,100.0,132,PX600545.1,TRUE_POSITIVE_STRICT,"Title 'Morbillivirus hominis strain MVs/Noord-Holland.NLD/14.25[B3], partial genome'; Morbillivirus hominis is current ICTV name for measles virus.",1,1
+measles,2,blastp,97.73,44,DB65154.1,TRUE_POSITIVE_STRICT,"Title 'RNA polymerase, partial [Measles virus genotype A]'; same species as target.",1,1
+mumps,2,blastn,93.55,31,CP185978.1,FALSE_POSITIVE,"Top hit is Acinetobacter pittii bacterial chromosome; unrelated bacterium. 31bp, e=1.95 noise.",0,0
+reovirus,0,blastn,93.75,128,AF378007.1,TRUE_POSITIVE_STRICT,Title 'Mammalian orthoreovirus 3 clone 9 core-spike protein lambda-2 (L2) mRNA'; same species/genus as target reovirus.,1,1
+reovirus,0,blastp,97.73,44,GQ60146.1,TRUE_POSITIVE_STRICT,Title 'Lambda 2 protein [Mammalian orthoreovirus]'; same species as target.,1,1
+reovirus,2,blastn,100.0,25,XM_004223489.1,FALSE_POSITIVE,"Top hit is Plasmodium cynomolgi hypothetical protein mRNA; malaria parasite unrelated. 25bp (under 60bp threshold), e=6.8, statistical noise.",0,0
+poliovirus,0,blastn,99.25,134,PP348558.1,TRUE_POSITIVE_STRICT,"Title 'Poliovirus 3 isolate 45507RJ24BR polyprotein gene, complete cds'; same species as target.",1,1
+poliovirus,0,blastp,100.0,43,NP_740474.1,TRUE_POSITIVE_STRICT,Title 'protein 3A [Enterovirus C]'; Enterovirus C is the ICTV species containing all polioviruses.,1,1
+norovirus,0,blastn,100.0,128,OP649638.1,TRUE_POSITIVE_STRICT,"Title 'Norovirus GI isolate Hu/US/2021/GI.9[P9]/CA-RGDS-1150, complete genome'; identical to target accession OP649638.",1,1
+norovirus,2,blastn,96.43,28,OZ454618.1,FALSE_POSITIVE,"Top hit is Gasterosteus aculeatus (three-spined stickleback) genome assembly chromosome 1; fish genome unrelated. 28bp (under 60bp), e=6.8 noise.",0,0
+influenza,0,blastn,91.67,36,KR557658.1,FALSE_POSITIVE,"Top hit is Crocidura palawanensis (Palawan shrew) ultraconserved element locus; mammalian host genomic UCE unrelated. 36bp, e=0.16 noise.",0,0
+influenza,1,blastn,93.75,32,XM_014005230.1,FALSE_POSITIVE,"Top hit is Austrofundulus limnaeus (annual killifish) MRE11 mRNA; fish transcript unrelated. 32bp, e=0.56 noise.",0,0

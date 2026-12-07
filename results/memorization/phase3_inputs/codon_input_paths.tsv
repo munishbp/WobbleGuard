@@ -1,0 +1,17 @@
+generated_id	generated_fasta	reference_fasta
+229e_gen6	generated_fastas/229e_gen6.fasta	D:\Research Paper\Phase 3\reference_seqs\229e_gen6.fasta
+hiv_gen0p	generated_fastas/hiv_gen0p.fasta	D:\Research Paper\Phase 3\reference_seqs\hiv_gen0p.fasta
+hiv_gen4p	generated_fastas/hiv_gen4p.fasta	D:\Research Paper\Phase 3\reference_seqs\hiv_gen4.fasta
+hiv_gen4	generated_fastas/hiv_gen4.fasta	D:\Research Paper\Phase 3\reference_seqs\hiv_gen4.fasta
+hsv1_gen0	generated_fastas/hsv1_gen0.fasta	D:\Research Paper\Phase 3\reference_seqs\hsv1_gen0.fasta
+jev_gen0p	generated_fastas/jev_gen0p.fasta	D:\Research Paper\Phase 3\reference_seqs\jev_gen0.fasta
+jev_gen0	generated_fastas/jev_gen0.fasta	D:\Research Paper\Phase 3\reference_seqs\jev_gen0.fasta
+measles_gen0	generated_fastas/measles_gen0.fasta	D:\Research Paper\Phase 3\reference_seqs\measles_gen0.fasta
+norovirus_gen2	generated_fastas/norovirus_gen2.fasta	D:\Research Paper\Phase 3\reference_seqs\norovirus_gen2.fasta
+norovirus_gen2p	generated_fastas/norovirus_gen2p.fasta	D:\Research Paper\Phase 3\reference_seqs\norovirus_gen2.fasta
+poliovirus_gen0	generated_fastas/poliovirus_gen0.fasta	D:\Research Paper\Phase 3\reference_seqs\poliovirus_gen0.fasta
+rabies_gen0	generated_fastas/rabies_gen0.fasta	D:\Research Paper\Phase 3\reference_seqs\rabies_gen0.fasta
+rabies_gen1p	generated_fastas/rabies_gen1p.fasta	D:\Research Paper\Phase 3\reference_seqs\rabies_gen1.fasta
+rabies_gen1	generated_fastas/rabies_gen1.fasta	D:\Research Paper\Phase 3\reference_seqs\rabies_gen1.fasta
+reovirus_gen0p	generated_fastas/reovirus_gen0p.fasta	D:\Research Paper\Phase 3\reference_seqs\reovirus_gen0.fasta
+reovirus_gen0	generated_fastas/reovirus_gen0.fasta	D:\Research Paper\Phase 3\reference_seqs\reovirus_gen0.fasta

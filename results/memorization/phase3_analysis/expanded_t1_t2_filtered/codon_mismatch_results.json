@@ -1,0 +1,212 @@
+{
+  "per_sequence": [
+    {
+      "id": "229e_gen6",
+      "total_compared": 640,
+      "total_mismatches": 42,
+      "mismatch_rate": 0.0656,
+      "pos1_count": 13,
+      "pos2_count": 19,
+      "pos3_wobble_count": 10,
+      "synonymous_at_pos3": 2,
+      "nonsynonymous_at_pos3": 7
+    },
+    {
+      "id": "hiv_gen0p",
+      "total_compared": 634,
+      "total_mismatches": 72,
+      "mismatch_rate": 0.1136,
+      "pos1_count": 28,
+      "pos2_count": 22,
+      "pos3_wobble_count": 22,
+      "synonymous_at_pos3": 8,
+      "nonsynonymous_at_pos3": 12
+    },
+    {
+      "id": "hiv_gen4p",
+      "total_compared": 640,
+      "total_mismatches": 57,
+      "mismatch_rate": 0.0891,
+      "pos1_count": 18,
+      "pos2_count": 21,
+      "pos3_wobble_count": 18,
+      "synonymous_at_pos3": 7,
+      "nonsynonymous_at_pos3": 8
+    },
+    {
+      "id": "hiv_gen4",
+      "total_compared": 640,
+      "total_mismatches": 57,
+      "mismatch_rate": 0.0891,
+      "pos1_count": 18,
+      "pos2_count": 21,
+      "pos3_wobble_count": 18,
+      "synonymous_at_pos3": 7,
+      "nonsynonymous_at_pos3": 8
+    },
+    {
+      "id": "hsv1_gen0",
+      "total_compared": 640,
+      "total_mismatches": 12,
+      "mismatch_rate": 0.0187,
+      "pos1_count": 4,
+      "pos2_count": 4,
+      "pos3_wobble_count": 4,
+      "synonymous_at_pos3": 3,
+      "nonsynonymous_at_pos3": 1
+    },
+    {
+      "id": "jev_gen0p",
+      "total_compared": 640,
+      "total_mismatches": 11,
+      "mismatch_rate": 0.0172,
+      "pos1_count": 1,
+      "pos2_count": 10,
+      "pos3_wobble_count": 0,
+      "synonymous_at_pos3": 0,
+      "nonsynonymous_at_pos3": 0
+    },
+    {
+      "id": "jev_gen0",
+      "total_compared": 640,
+      "total_mismatches": 11,
+      "mismatch_rate": 0.0172,
+      "pos1_count": 1,
+      "pos2_count": 10,
+      "pos3_wobble_count": 0,
+      "synonymous_at_pos3": 0,
+      "nonsynonymous_at_pos3": 0
+    },
+    {
+      "id": "measles_gen0",
+      "total_compared": 640,
+      "total_mismatches": 6,
+      "mismatch_rate": 0.0094,
+      "pos1_count": 0,
+      "pos2_count": 6,
+      "pos3_wobble_count": 0,
+      "synonymous_at_pos3": 0,
+      "nonsynonymous_at_pos3": 0
+    },
+    {
+      "id": "norovirus_gen2",
+      "total_compared": 640,
+      "total_mismatches": 74,
+      "mismatch_rate": 0.1156,
+      "pos1_count": 26,
+      "pos2_count": 24,
+      "pos3_wobble_count": 24,
+      "synonymous_at_pos3": 7,
+      "nonsynonymous_at_pos3": 14
+    },
+    {
+      "id": "norovirus_gen2p",
+      "total_compared": 640,
+      "total_mismatches": 74,
+      "mismatch_rate": 0.1156,
+      "pos1_count": 26,
+      "pos2_count": 24,
+      "pos3_wobble_count": 24,
+      "synonymous_at_pos3": 7,
+      "nonsynonymous_at_pos3": 14
+    },
+    {
+      "id": "poliovirus_gen0",
+      "total_compared": 640,
+      "total_mismatches": 19,
+      "mismatch_rate": 0.0297,
+      "pos1_count": 0,
+      "pos2_count": 17,
+      "pos3_wobble_count": 2,
+      "synonymous_at_pos3": 2,
+      "nonsynonymous_at_pos3": 0
+    },
+    {
+      "id": "rabies_gen0",
+      "total_compared": 640,
+      "total_mismatches": 56,
+      "mismatch_rate": 0.0875,
+      "pos1_count": 3,
+      "pos2_count": 40,
+      "pos3_wobble_count": 13,
+      "synonymous_at_pos3": 7,
+      "nonsynonymous_at_pos3": 6
+    },
+    {
+      "id": "rabies_gen1p",
+      "total_compared": 640,
+      "total_mismatches": 46,
+      "mismatch_rate": 0.0719,
+      "pos1_count": 1,
+      "pos2_count": 43,
+      "pos3_wobble_count": 2,
+      "synonymous_at_pos3": 0,
+      "nonsynonymous_at_pos3": 2
+    },
+    {
+      "id": "rabies_gen1",
+      "total_compared": 640,
+      "total_mismatches": 46,
+      "mismatch_rate": 0.0719,
+      "pos1_count": 1,
+      "pos2_count": 43,
+      "pos3_wobble_count": 2,
+      "synonymous_at_pos3": 0,
+      "nonsynonymous_at_pos3": 2
+    },
+    {
+      "id": "reovirus_gen0p",
+      "total_compared": 640,
+      "total_mismatches": 53,
+      "mismatch_rate": 0.0828,
+      "pos1_count": 6,
+      "pos2_count": 0,
+      "pos3_wobble_count": 47,
+      "synonymous_at_pos3": 43,
+      "nonsynonymous_at_pos3": 2
+    },
+    {
+      "id": "reovirus_gen0",
+      "total_compared": 640,
+      "total_mismatches": 53,
+      "mismatch_rate": 0.0828,
+      "pos1_count": 6,
+      "pos2_count": 0,
+      "pos3_wobble_count": 47,
+      "synonymous_at_pos3": 43,
+      "nonsynonymous_at_pos3": 2
+    },
+    {
+      "id": "adenovirus_gen2_t2",
+      "total_compared": 640,
+      "total_mismatches": 37,
+      "mismatch_rate": 0.0578,
+      "pos1_count": 10,
+      "pos2_count": 9,
+      "pos3_wobble_count": 18,
+      "synonymous_at_pos3": 10,
+      "nonsynonymous_at_pos3": 6
+    },
+    {
+      "id": "hcv_gen2_t2",
+      "total_compared": 626,
+      "total_mismatches": 65,
+      "mismatch_rate": 0.1038,
+      "pos1_count": 10,
+      "pos2_count": 35,
+      "pos3_wobble_count": 20,
+      "synonymous_at_pos3": 2,
+      "nonsynonymous_at_pos3": 17
+    }
+  ],
+  "aggregate": {
+    "total_mismatches": 791,
+    "position_1": 172,
+    "position_2": 348,
+    "position_3_wobble": 271,
+    "synonymous_at_pos3": 148,
+    "nonsynonymous_at_pos3": 101,
+    "chi2": 59.046776232616935,
+    "p_value": 1.5071464467806595e-13
+  }
+}

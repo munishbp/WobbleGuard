@@ -1,0 +1,13 @@
+metric,value
+n_sequences,50
+n_wrong_keys_per_seq,50
+correct_mean_z,4.324156068661671
+correct_std_z,0.7195349573700226
+correct_min_z,3.0549042011631364
+wrong_mean_z,0.15634315650068795
+wrong_std_z,1.0195933608622536
+wrong_max_z,3.4486524735750264
+wrong_99th_pctile_z,2.462372079642058
+wrong_key_fpr,0.0144
+separation_margin,4.167812912160984
+elapsed_sec,52.314473390579224

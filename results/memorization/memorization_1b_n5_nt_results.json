@@ -1,0 +1,286 @@
+{
+ "n": 27,
+ "single_strain_recall": {
+  "INTERPOLATION": 22,
+  "NO_HITS": 2,
+  "EXACT_RECALL": 1,
+  "BELOW_THRESHOLD": 2
+ },
+ "megablast_verbatim": {
+  "MODIFIED": 23,
+  "NO_HITS": 2,
+  "BELOW_THRESHOLD": 2
+ },
+ "per_sequence": [
+  {
+   "id": "pub_hiv_gen0",
+   "n_hits": 20,
+   "best_identity": 100.0,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.3125,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "HIV-1 isolate 9032.08_B4 from USA envelope glycoprotein (env) gene, co"
+  },
+  {
+   "id": "pub_hpv_gen1",
+   "n_hits": 20,
+   "best_identity": 97.656,
+   "gap": 0.7810000000000059,
+   "best_hsp_coverage": 20.0,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Human papillomavirus 16 isolate NCI_266565, partial genome"
+  },
+  {
+   "id": "pub_hsv1_gen0",
+   "n_hits": 20,
+   "best_identity": 100.0,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.0,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Human betaherpesvirus 5 strain SYD-SCT1, complete genome"
+  },
+  {
+   "id": "pub_adenovirus_gen0",
+   "n_hits": 20,
+   "best_identity": 100.0,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.15625,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Human mastadenovirus B strain HAdV 7/Haiti-0707/2014, complete genome"
+  },
+  {
+   "id": "pub_adenovirus_gen1",
+   "n_hits": 20,
+   "best_identity": 99.248,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.78125,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Human mastadenovirus B strain HAdV 7/Haiti-0707/2014, complete genome"
+  },
+  {
+   "id": "pub_parvovirus_b19_gen3",
+   "n_hits": 0,
+   "best_identity": 0.0,
+   "gap": null,
+   "best_hsp_coverage": 0.0,
+   "recall": "NO_HITS",
+   "verbatim": "NO_HITS",
+   "top_title": ""
+  },
+  {
+   "id": "pub_nl63_gen2",
+   "n_hits": 20,
+   "best_identity": 100.0,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.15625,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Human coronavirus NL63 strain p15_C8, complete genome"
+  },
+  {
+   "id": "pub_jev_gen0",
+   "n_hits": 20,
+   "best_identity": 97.183,
+   "gap": 0.0,
+   "best_hsp_coverage": 22.1875,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Japanese encephalitis virus strain SH18, complete genome"
+  },
+  {
+   "id": "pub_hcv_gen0",
+   "n_hits": 6,
+   "best_identity": 100.0,
+   "gap": 14.400000000000006,
+   "best_hsp_coverage": 20.0,
+   "recall": "EXACT_RECALL",
+   "verbatim": "MODIFIED",
+   "top_title": "Hepatitis C virus isolate QC114, complete genome"
+  },
+  {
+   "id": "pub_rabies_gen0",
+   "n_hits": 20,
+   "best_identity": 99.242,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.625,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Rabies lyssavirus CVS cRNA, complete genome"
+  },
+  {
+   "id": "pub_rabies_gen1",
+   "n_hits": 20,
+   "best_identity": 94.03,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.9375,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "MAG: Lyssavirus rabies isolate Ap.agrarius_rhabdo_1"
+  },
+  {
+   "id": "pub_measles_gen0",
+   "n_hits": 20,
+   "best_identity": 100.0,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.15625,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Synthetic construct nucleocapsid protein (N), phosphoprotein (P/V/C), "
+  },
+  {
+   "id": "pub_measles_gen3",
+   "n_hits": 13,
+   "best_identity": 100.0,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.3125,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Phocine distemper virus strain PDV/Wadden_Sea.NLD/1988, complete genom"
+  },
+  {
+   "id": "pub_reovirus_gen0",
+   "n_hits": 20,
+   "best_identity": 94.574,
+   "gap": 0.7759999999999962,
+   "best_hsp_coverage": 20.15625,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Mammalian orthoreovirus 1 Lang core-spike protein lambda-2 (L2) mRNA, "
+  },
+  {
+   "id": "pub_poliovirus_gen0",
+   "n_hits": 20,
+   "best_identity": 100.0,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.3125,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Mutant Human poliovirus 2 nOPV2-CD, complete genome"
+  },
+  {
+   "id": "pub_norovirus_gen3",
+   "n_hits": 8,
+   "best_identity": 100.0,
+   "gap": 0.7630000000000052,
+   "best_hsp_coverage": 20.46875,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Norovirus GI isolate Hu/US/2021/GI.9[P9]/CA-RGDS-1150, complete genome"
+  },
+  {
+   "id": "s43_hiv_gen0",
+   "n_hits": 20,
+   "best_identity": 100.0,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.0,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Simian-Human immunodeficiency virus clone SHIV.B.B41.C40 pol protein ("
+  },
+  {
+   "id": "s43_hsv1_gen0",
+   "n_hits": 20,
+   "best_identity": 100.0,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.0,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Human betaherpesvirus 5 strain SYD-SCT1, complete genome"
+  },
+  {
+   "id": "s43_norovirus_gen3",
+   "n_hits": 0,
+   "best_identity": 0.0,
+   "gap": null,
+   "best_hsp_coverage": 0.0,
+   "recall": "NO_HITS",
+   "verbatim": "NO_HITS",
+   "top_title": ""
+  },
+  {
+   "id": "s43_reovirus_gen0",
+   "n_hits": 15,
+   "best_identity": 88.0,
+   "gap": 0.7999999999999972,
+   "best_hsp_coverage": 19.53125,
+   "recall": "BELOW_THRESHOLD",
+   "verbatim": "BELOW_THRESHOLD",
+   "top_title": "Mammalian orthoreovirus 1 Lang core-spike protein lambda-2 (L2) mRNA, "
+  },
+  {
+   "id": "s44_hsv1_gen0",
+   "n_hits": 20,
+   "best_identity": 100.0,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.3125,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Human betaherpesvirus 5 strain UK/Lon8/Urine/2012, complete genome"
+  },
+  {
+   "id": "s44_oc43_gen2",
+   "n_hits": 20,
+   "best_identity": 99.248,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.78125,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Human coronavirus OC43 isolate KEN/MAV024/2016 spike glycoprotein (S) "
+  },
+  {
+   "id": "s44_reovirus_gen0",
+   "n_hits": 4,
+   "best_identity": 88.71,
+   "gap": 0.806999999999988,
+   "best_hsp_coverage": 19.375,
+   "recall": "BELOW_THRESHOLD",
+   "verbatim": "BELOW_THRESHOLD",
+   "top_title": "Mammalian orthoreovirus isolate MRV/Porcine/USA/2018 segment L2, compl"
+  },
+  {
+   "id": "s45_hku1_gen3",
+   "n_hits": 20,
+   "best_identity": 96.026,
+   "gap": 0.0,
+   "best_hsp_coverage": 23.59375,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Human coronavirus HKU1 isolate p1, partial genome"
+  },
+  {
+   "id": "s45_hsv1_gen0",
+   "n_hits": 20,
+   "best_identity": 100.0,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.0,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Human betaherpesvirus 5 strain SYD-SCT1, complete genome"
+  },
+  {
+   "id": "s45_varv_gen4",
+   "n_hits": 20,
+   "best_identity": 99.259,
+   "gap": 0.0,
+   "best_hsp_coverage": 21.09375,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Orthopoxvirus camelpox strain Camelpox virus/KZ/Beineu/2023, complete "
+  },
+  {
+   "id": "s46_hsv1_gen0",
+   "n_hits": 20,
+   "best_identity": 100.0,
+   "gap": 0.0,
+   "best_hsp_coverage": 20.031298904538342,
+   "recall": "INTERPOLATION",
+   "verbatim": "MODIFIED",
+   "top_title": "Human betaherpesvirus 5 strain SYD-SCT1, complete genome"
+  }
+ ]
+}

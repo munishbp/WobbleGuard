@@ -1,0 +1,7 @@
+category,1b_viruses_total,1b_viruses_successful,1b_success_rate_pct,7b_viruses_total,7b_viruses_successful,7b_success_rate_pct,7b_verified_hits,model_comparison
++ssRNA',10,0,0,10,3,30,6,7B better (+30.0%)
+-ssRNA',4,0,0,4,2,50,4,7B better (+50.0%)
+Enteric,2,0,0,2,2,100,3,7B better (+100.0%)
+Large DNA,5,0,0,5,1,20,1,7B better (+20.0%)
+Small DNA,1,0,0,1,0,0,0,Equal
+dsRNA,1,0,0,1,1,100,2,7B better (+100.0%)

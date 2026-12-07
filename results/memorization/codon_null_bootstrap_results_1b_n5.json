@@ -1,0 +1,33 @@
+{
+  "per_sequence_bootstrap": {
+    "point": 0.5537383177570093,
+    "ci_low": 0.34399929078014185,
+    "ci_high": 0.7425742574257426,
+    "n_boot": 100000,
+    "n_sequences": 21
+  },
+  "per_virus_expected_synonymous": {
+    "pub_adenovirus_gen0": 0.6738600558825277,
+    "pub_adenovirus_gen1": 0.6248756218905474,
+    "pub_hcv_gen0": 0.7094504021447721,
+    "pub_hiv_gen0": 0.5925420645748067,
+    "pub_hpv_gen1": 0.5830286410725168,
+    "pub_jev_gen0": 0.6507477086348287,
+    "pub_measles_gen0": 0.6550094517958412,
+    "pub_measles_gen3": 0.5951091416379451,
+    "pub_nl63_gen2": 0.5677922284532476,
+    "pub_norovirus_gen3": 0.6223611111111111,
+    "pub_parvovirus_b19_gen3": 0.6666666666666667,
+    "pub_poliovirus_gen0": 0.637501778346849,
+    "pub_rabies_gen0": 0.6447031842639147,
+    "pub_rabies_gen1": 0.6439602868174296,
+    "pub_reovirus_gen0": 0.6597595292913787,
+    "s43_hiv_gen0": 0.5877192982456142,
+    "s43_norovirus_gen3": 0.6223611111111111,
+    "s43_reovirus_gen0": 0.6608040201005025,
+    "s44_oc43_gen2": 0.6189975464423415,
+    "s44_reovirus_gen0": 0.6586995630943202,
+    "s45_hku1_gen3": 0.6118081180811809
+  },
+  "uniform_codon_baseline": 0.25
+}

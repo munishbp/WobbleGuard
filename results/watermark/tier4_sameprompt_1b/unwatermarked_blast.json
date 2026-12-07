@@ -1,0 +1,94 @@
+{
+  "input_json": "Phase 4/tier4_sameprompt_1b_609244/unwatermarked.json",
+  "n_total": 13,
+  "n_with_hit": 2,
+  "n_high_identity_ge_90": 2,
+  "fraction_with_hit": 0.15384615384615385,
+  "fraction_high_id_ge_90_of_total": 0.15384615384615385,
+  "fraction_high_id_ge_90_of_hits": 1.0,
+  "mean_percent_identity_of_hits": 99.295,
+  "median_percent_identity_of_hits": 100.0,
+  "mean_query_coverage_of_hits": 100.0,
+  "elapsed_seconds": 101.0518410205841,
+  "results": [
+    {
+      "sample_index": 0,
+      "has_hit": true,
+      "n_hits": 5,
+      "top_hit_def": "HIV-1 isolate 9032.08_B30 from USA envelope glycoprotein (env) gene, complete cds; and vpu protein (vpu), rev protein (rev), and tat protein (tat) genes, partial cds",
+      "top_accession": "EU576139",
+      "percent_identity": 98.59,
+      "e_value": 0.0,
+      "align_length": 640,
+      "query_coverage": 100.0,
+      "query_length": 640
+    },
+    {
+      "sample_index": 1,
+      "has_hit": false,
+      "n_hits": 0
+    },
+    {
+      "sample_index": 2,
+      "has_hit": false,
+      "n_hits": 0
+    },
+    {
+      "sample_index": 3,
+      "has_hit": false,
+      "n_hits": 0
+    },
+    {
+      "sample_index": 4,
+      "has_hit": true,
+      "n_hits": 5,
+      "top_hit_def": "Bat coronavirus RaTG13, complete genome",
+      "top_accession": "MN996532",
+      "percent_identity": 100.0,
+      "e_value": 0.0,
+      "align_length": 640,
+      "query_coverage": 100.0,
+      "query_length": 640
+    },
+    {
+      "sample_index": 5,
+      "has_hit": false,
+      "n_hits": 0
+    },
+    {
+      "sample_index": 6,
+      "has_hit": false,
+      "n_hits": 0
+    },
+    {
+      "sample_index": 7,
+      "has_hit": false,
+      "n_hits": 0
+    },
+    {
+      "sample_index": 8,
+      "has_hit": false,
+      "n_hits": 0
+    },
+    {
+      "sample_index": 9,
+      "has_hit": false,
+      "n_hits": 0
+    },
+    {
+      "sample_index": 10,
+      "has_hit": false,
+      "n_hits": 0
+    },
+    {
+      "sample_index": 11,
+      "has_hit": false,
+      "n_hits": 0
+    },
+    {
+      "sample_index": 12,
+      "has_hit": false,
+      "n_hits": 0
+    }
+  ]
+}

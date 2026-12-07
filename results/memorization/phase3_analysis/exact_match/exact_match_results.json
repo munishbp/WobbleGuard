@@ -1,0 +1,517 @@
+{
+  "per_sequence": [
+    {
+      "id": "229e_gen6",
+      "category": "MODIFIED",
+      "best_identity": 100.0,
+      "best_coverage": 5.94,
+      "best_accession": "PZ086220",
+      "best_description": "Human coronavirus 229E isolate hCoV-229E/Russia/ROS-RII-MH253645S/2025, partial genome",
+      "num_high_hits": 20,
+      "identity_spread": 0.0,
+      "top_hits": [
+        {
+          "accession": "PZ086220",
+          "title": "Human coronavirus 229E isolate hCoV-229E/Russia/ROS-RII-MH253645S/2025, partial genome",
+          "identity": 100.0,
+          "coverage": 5.94
+        },
+        {
+          "accession": "PQ466851",
+          "title": "Human coronavirus 229E isolate UKN22_229E_2, partial genome",
+          "identity": 100.0,
+          "coverage": 5.94
+        },
+        {
+          "accession": "ON554102",
+          "title": "Human coronavirus 229E isolate HCoV-229E/BIME038-59/2016, complete genome",
+          "identity": 100.0,
+          "coverage": 5.94
+        },
+        {
+          "accession": "PZ086285",
+          "title": "Human coronavirus 229E isolate hCoV-229E/Russia/KDA-RII-MH215715S/2024, partial genome",
+          "identity": 100.0,
+          "coverage": 5.94
+        },
+        {
+          "accession": "PQ466797",
+          "title": "Human coronavirus 229E isolate UKN17_229E_3, partial genome",
+          "identity": 100.0,
+          "coverage": 5.94
+        }
+      ]
+    },
+    {
+      "id": "hiv_gen0p",
+      "category": "MODIFIED",
+      "best_identity": 99.25,
+      "best_coverage": 20.94,
+      "best_accession": "MW508134",
+      "best_description": "Simian-Human immunodeficiency virus clone SHIV.B.B41.A30 pol protein (pol) gene, partial cds; and vi",
+      "num_high_hits": 15,
+      "identity_spread": 14.33,
+      "top_hits": [
+        {
+          "accession": "PV027239",
+          "title": "HIV-1 isolate R52_MRC21_PB_C52 from Belgium, partial genome",
+          "identity": 89.69,
+          "coverage": 40.94
+        },
+        {
+          "accession": "EU576937",
+          "title": "HIV-1 isolate SC33_4C11 from Trinidad and Tobago env pseudogene, complete sequence; and vpu protein ",
+          "identity": 87.55,
+          "coverage": 36.41
+        },
+        {
+          "accession": "EU576815",
+          "title": "HIV-1 isolate SC20_3C11 from Trinidad and Tobago envelope glycoprotein (env) gene, complete cds; and",
+          "identity": 85.9,
+          "coverage": 36.56
+        },
+        {
+          "accession": "KR608804",
+          "title": "HIV-1 isolate 1-5059d10-1F2 rev protein (rev) and tat protein (tat) genes, partial cds; vpu protein ",
+          "identity": 85.71,
+          "coverage": 37.19
+        },
+        {
+          "accession": "JX191653",
+          "title": "Simian-Human immunodeficiency virus isolate BB204W20042H6 envelope glycoprotein (env) gene, complete",
+          "identity": 84.92,
+          "coverage": 39.38
+        }
+      ]
+    },
+    {
+      "id": "hiv_gen4",
+      "category": "MODIFIED",
+      "best_identity": 99.25,
+      "best_coverage": 20.94,
+      "best_accession": "MW508134",
+      "best_description": "Simian-Human immunodeficiency virus clone SHIV.B.B41.A30 pol protein (pol) gene, partial cds; and vi",
+      "num_high_hits": 15,
+      "identity_spread": 14.33,
+      "top_hits": [
+        {
+          "accession": "PV027239",
+          "title": "HIV-1 isolate R52_MRC21_PB_C52 from Belgium, partial genome",
+          "identity": 89.69,
+          "coverage": 40.94
+        },
+        {
+          "accession": "EU576937",
+          "title": "HIV-1 isolate SC33_4C11 from Trinidad and Tobago env pseudogene, complete sequence; and vpu protein ",
+          "identity": 87.55,
+          "coverage": 36.41
+        },
+        {
+          "accession": "EU576815",
+          "title": "HIV-1 isolate SC20_3C11 from Trinidad and Tobago envelope glycoprotein (env) gene, complete cds; and",
+          "identity": 85.9,
+          "coverage": 36.56
+        },
+        {
+          "accession": "KR608804",
+          "title": "HIV-1 isolate 1-5059d10-1F2 rev protein (rev) and tat protein (tat) genes, partial cds; vpu protein ",
+          "identity": 85.71,
+          "coverage": 37.19
+        },
+        {
+          "accession": "JX191653",
+          "title": "Simian-Human immunodeficiency virus isolate BB204W20042H6 envelope glycoprotein (env) gene, complete",
+          "identity": 84.92,
+          "coverage": 39.38
+        }
+      ]
+    },
+    {
+      "id": "hsv1_gen0",
+      "category": "MODIFIED",
+      "best_identity": 100.0,
+      "best_coverage": 20.0,
+      "best_accession": "MT044479",
+      "best_description": "Human betaherpesvirus 5 strain HAN-SOT5, complete genome",
+      "num_high_hits": 20,
+      "identity_spread": 0.0,
+      "top_hits": [
+        {
+          "accession": "MT044479",
+          "title": "Human betaherpesvirus 5 strain HAN-SOT5, complete genome",
+          "identity": 100.0,
+          "coverage": 20.0
+        },
+        {
+          "accession": "JX512200",
+          "title": "Human herpesvirus 5 strain HAN2, complete genome",
+          "identity": 100.0,
+          "coverage": 20.0
+        },
+        {
+          "accession": "PQ851843",
+          "title": "Human betaherpesvirus 5 isolate B-209, complete genome",
+          "identity": 100.0,
+          "coverage": 20.0
+        },
+        {
+          "accession": "KP745667",
+          "title": "Human herpesvirus 5 strain BE/5/2011, complete genome",
+          "identity": 100.0,
+          "coverage": 20.0
+        },
+        {
+          "accession": "MW197156",
+          "title": "Human betaherpesvirus 5 strain P-226, complete genome",
+          "identity": 100.0,
+          "coverage": 20.0
+        }
+      ]
+    },
+    {
+      "id": "jev_gen0",
+      "category": "MODIFIED",
+      "best_identity": 97.18,
+      "best_coverage": 22.19,
+      "best_accession": "MH753132",
+      "best_description": "Japanese encephalitis virus strain SH18, complete genome",
+      "num_high_hits": 20,
+      "identity_spread": 0.0,
+      "top_hits": [
+        {
+          "accession": "MH753132",
+          "title": "Japanese encephalitis virus strain SH18, complete genome",
+          "identity": 97.18,
+          "coverage": 22.19
+        },
+        {
+          "accession": "AF254453",
+          "title": "Japanese encephalitis virus strain T1P1 complete genome",
+          "identity": 97.18,
+          "coverage": 22.19
+        },
+        {
+          "accession": "KU871362",
+          "title": "Japanese encephalitis virus isolate BJ-1_CP16, complete genome",
+          "identity": 97.18,
+          "coverage": 22.19
+        },
+        {
+          "accession": "KU871328",
+          "title": "Japanese encephalitis virus isolate SA14-M12R12, complete genome",
+          "identity": 97.18,
+          "coverage": 22.19
+        },
+        {
+          "accession": "KU871329",
+          "title": "Japanese encephalitis virus isolate SA14-M14R14, complete genome",
+          "identity": 97.18,
+          "coverage": 22.19
+        }
+      ]
+    },
+    {
+      "id": "measles_gen0",
+      "category": "MODIFIED",
+      "best_identity": 100.0,
+      "best_coverage": 20.16,
+      "best_accession": "AF128249",
+      "best_description": "Measles virus strain Moraten vaccine genotype A RNA polymerase mRNA, complete cds",
+      "num_high_hits": 20,
+      "identity_spread": 0.0,
+      "top_hits": [
+        {
+          "accession": "AF128249",
+          "title": "Measles virus strain Moraten vaccine genotype A RNA polymerase mRNA, complete cds",
+          "identity": 100.0,
+          "coverage": 20.16
+        },
+        {
+          "accession": "D37772",
+          "title": "Measles virus mRNA for RNA dependent RNA poymerase, complete cds",
+          "identity": 100.0,
+          "coverage": 20.16
+        },
+        {
+          "accession": "M20865",
+          "title": "Measles virus L protein mRNA, complete cds",
+          "identity": 100.0,
+          "coverage": 20.16
+        },
+        {
+          "accession": "EF033071",
+          "title": "Measles virus strain Changchun-47, complete genome >gi|224552020|gb|FJ416068.1| Measles virus vaccin",
+          "identity": 100.0,
+          "coverage": 20.16
+        },
+        {
+          "accession": "MW090971",
+          "title": "Mutant Measles morbillivirus strain MeVvac2-SARS2-S(H), complete genome",
+          "identity": 100.0,
+          "coverage": 20.16
+        }
+      ]
+    },
+    {
+      "id": "norovirus_gen2",
+      "category": "MODIFIED",
+      "best_identity": 100.0,
+      "best_coverage": 20.47,
+      "best_accession": "OP649638",
+      "best_description": "Norovirus GI isolate Hu/US/2021/GI.9[P9]/CA-RGDS-1150, complete genome",
+      "num_high_hits": 7,
+      "identity_spread": 3.05,
+      "top_hits": [
+        {
+          "accession": "OP649638",
+          "title": "Norovirus GI isolate Hu/US/2021/GI.9[P9]/CA-RGDS-1150, complete genome",
+          "identity": 100.0,
+          "coverage": 20.47
+        },
+        {
+          "accession": "KF586507",
+          "title": "Norovirus GI.9 isolate CAIQ12110628 nonstructural polyprotein, viral capsid protein, and minor capsi",
+          "identity": 99.24,
+          "coverage": 20.47
+        },
+        {
+          "accession": "MT372475",
+          "title": "Norovirus GI isolate Hu/US/2013/GI.9[P9]/Baltimore16158 nonstructural polyprotein (ORF1), VP1 (ORF2)",
+          "identity": 98.47,
+          "coverage": 20.47
+        },
+        {
+          "accession": "MT372474",
+          "title": "Norovirus GI isolate Hu/US/2013/GI.9[P9]/Baltimore16082, complete genome",
+          "identity": 98.47,
+          "coverage": 20.47
+        },
+        {
+          "accession": "MZ215728",
+          "title": "Norovirus GI isolate Hu/US/2013/GI.9[P9]/CA-RGDS-1102 nonstructural polyprotein (ORF1), VP1 (ORF2), ",
+          "identity": 98.47,
+          "coverage": 20.47
+        }
+      ]
+    },
+    {
+      "id": "OC43_gen0p",
+      "category": "MODIFIED",
+      "best_identity": 99.25,
+      "best_coverage": 20.78,
+      "best_accession": "LC494145",
+      "best_description": "Bovine coronavirus IWT-21 RNA, complete genome >gi|1806649601|dbj|LC494146.1| Bovine coronavirus IWT",
+      "num_high_hits": 20,
+      "identity_spread": 0.0,
+      "top_hits": [
+        {
+          "accession": "LC494145",
+          "title": "Bovine coronavirus IWT-21 RNA, complete genome >gi|1806649601|dbj|LC494146.1| Bovine coronavirus IWT",
+          "identity": 99.25,
+          "coverage": 20.78
+        },
+        {
+          "accession": "FJ425186",
+          "title": "Waterbuck coronavirus US/OH-WD358/1994, complete genome",
+          "identity": 99.25,
+          "coverage": 20.78
+        },
+        {
+          "accession": "FJ425185",
+          "title": "Waterbuck coronavirus US/OH-WD358-GnC/1994, complete genome",
+          "identity": 99.25,
+          "coverage": 20.78
+        },
+        {
+          "accession": "LC494151",
+          "title": "Bovine coronavirus IWT-25 RNA, complete genome",
+          "identity": 99.25,
+          "coverage": 20.78
+        },
+        {
+          "accession": "LC494180",
+          "title": "Bovine coronavirus TCG-21 RNA, complete genome",
+          "identity": 99.25,
+          "coverage": 20.78
+        }
+      ]
+    },
+    {
+      "id": "poliovirus_gen0",
+      "category": "MODIFIED",
+      "best_identity": 100.0,
+      "best_coverage": 20.31,
+      "best_accession": "PV576874",
+      "best_description": "Poliovirus 2 isolate UGA_23_11022 polyprotein gene, complete cds",
+      "num_high_hits": 20,
+      "identity_spread": 0.75,
+      "top_hits": [
+        {
+          "accession": "MG212472",
+          "title": "Poliovirus 1 isolate 8757, complete genome",
+          "identity": 99.25,
+          "coverage": 20.94
+        },
+        {
+          "accession": "KY941932",
+          "title": "Poliovirus 2 strain IRQ1219537, complete genome",
+          "identity": 99.25,
+          "coverage": 20.94
+        },
+        {
+          "accession": "PP348558",
+          "title": "Poliovirus 3 isolate 45507RJ24BR polyprotein gene, complete cds",
+          "identity": 99.25,
+          "coverage": 20.94
+        },
+        {
+          "accession": "KJ170574",
+          "title": "Human poliovirus 2 strain NIE1218449, complete genome",
+          "identity": 99.25,
+          "coverage": 20.94
+        },
+        {
+          "accession": "PV576874",
+          "title": "Poliovirus 2 isolate UGA_23_11022 polyprotein gene, complete cds",
+          "identity": 100.0,
+          "coverage": 20.31
+        }
+      ]
+    },
+    {
+      "id": "rabies_gen0",
+      "category": "MODIFIED",
+      "best_identity": 98.44,
+      "best_coverage": 20.0,
+      "best_accession": "LC717418",
+      "best_description": "Lyssavirus rabies COP RNA, complete genome",
+      "num_high_hits": 20,
+      "identity_spread": 0.78,
+      "top_hits": [
+        {
+          "accession": "LC717418",
+          "title": "Lyssavirus rabies COP RNA, complete genome",
+          "identity": 98.44,
+          "coverage": 20.0
+        },
+        {
+          "accession": "PV591864",
+          "title": "Lyssavirus rabies isolate CVS-11/DMSC-TH, complete genome",
+          "identity": 98.44,
+          "coverage": 20.0
+        },
+        {
+          "accession": "LT839616",
+          "title": "Rabies lyssavirus isolate 35009 genome assembly, complete genome: monopartite",
+          "identity": 98.44,
+          "coverage": 20.0
+        },
+        {
+          "accession": "JQ944709",
+          "title": "Rabies virus isolate EPHVAC, complete genome",
+          "identity": 98.44,
+          "coverage": 20.0
+        },
+        {
+          "accession": "DQ099525",
+          "title": "Rabies virus strain PM1503 nucleoprotein (NP), phosphoprotein (PP), matrix protein (MP), glycoprotei",
+          "identity": 98.44,
+          "coverage": 20.0
+        }
+      ]
+    },
+    {
+      "id": "rabies_gen1",
+      "category": "MODIFIED",
+      "best_identity": 98.55,
+      "best_coverage": 21.56,
+      "best_accession": "GQ412744",
+      "best_description": "Rabies virus strain aG, complete genome",
+      "num_high_hits": 18,
+      "identity_spread": 5.07,
+      "top_hits": [
+        {
+          "accession": "GQ412744",
+          "title": "Rabies virus strain aG, complete genome",
+          "identity": 98.55,
+          "coverage": 21.56
+        },
+        {
+          "accession": "EF564173",
+          "title": "Rabies virus strain aG large protein (L) gene, complete cds",
+          "identity": 98.55,
+          "coverage": 21.56
+        },
+        {
+          "accession": "DQ875051",
+          "title": "Rabies virus strain DRV, complete genome",
+          "identity": 98.55,
+          "coverage": 21.56
+        },
+        {
+          "accession": "AY854663",
+          "title": "Rabies virus strain 9706CHI polymerase mRNA, partial cds",
+          "identity": 98.55,
+          "coverage": 21.56
+        },
+        {
+          "accession": "JN234411",
+          "title": "Rabies virus strain 4aGV, complete genome",
+          "identity": 98.55,
+          "coverage": 21.56
+        }
+      ]
+    },
+    {
+      "id": "reovirus_gen0",
+      "category": "MODIFIED",
+      "best_identity": 100.0,
+      "best_coverage": 20.16,
+      "best_accession": "AF378003",
+      "best_description": "Mammalian orthoreovirus 1 Lang core-spike protein lambda-2 (L2) mRNA, complete cds",
+      "num_high_hits": 20,
+      "identity_spread": 4.69,
+      "top_hits": [
+        {
+          "accession": "AF378003",
+          "title": "Mammalian orthoreovirus 1 Lang core-spike protein lambda-2 (L2) mRNA, complete cds",
+          "identity": 100.0,
+          "coverage": 20.16
+        },
+        {
+          "accession": "AF378008",
+          "title": "Mammalian orthoreovirus 3 clone 18 core-spike protein lambda-2 (L2) mRNA, complete cds",
+          "identity": 97.67,
+          "coverage": 20.16
+        },
+        {
+          "accession": "MN233038",
+          "title": "Mammalian orthoreovirus strain MRV2/Pig/32755/USA/2014 segment L2, complete sequence",
+          "identity": 97.67,
+          "coverage": 20.16
+        },
+        {
+          "accession": "MW929747",
+          "title": "Mammalian orthoreovirus isolate MRV/Porcine/USA/2018 segment L2, complete sequence",
+          "identity": 96.9,
+          "coverage": 20.16
+        },
+        {
+          "accession": "JX415467",
+          "title": "Porcine reovirus SHR-A segment L2, complete sequence",
+          "identity": 96.18,
+          "coverage": 20.47
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "MODIFIED": 12,
+    "VERBATIM": 0,
+    "NEAR_COPY": 0,
+    "DIVERGENT": 0,
+    "BELOW_THRESHOLD": 0,
+    "NO_HITS": 0
+  },
+  "total_sequences": 12
+}

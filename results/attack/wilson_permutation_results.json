@@ -1,0 +1,430 @@
+{
+  "table_1_7b_per_virus": [
+    {
+      "virus": "HIV",
+      "key": "hiv",
+      "gens": 7,
+      "blastn": 1,
+      "blastp": 2,
+      "verified_unique": 2,
+      "rate": 0.2857142857142857,
+      "ci_low": 0.0822171657090155,
+      "ci_high": 0.6410709098517873
+    },
+    {
+      "virus": "SARS-CoV-2",
+      "key": "sars_cov2",
+      "gens": 8,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.3244156195108769
+    },
+    {
+      "virus": "HPV",
+      "key": "hpv",
+      "gens": 6,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.3903430336530645
+    },
+    {
+      "virus": "HSV-1",
+      "key": "hsv1",
+      "gens": 5,
+      "blastn": 1,
+      "blastp": 0,
+      "verified_unique": 1,
+      "rate": 0.2,
+      "ci_low": 0.03622316096978745,
+      "ci_high": 0.6244717358814613
+    },
+    {
+      "virus": "VZV",
+      "key": "vzv",
+      "gens": 2,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.6576280471103807
+    },
+    {
+      "virus": "Adenovirus",
+      "key": "adenovirus",
+      "gens": 5,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104
+    },
+    {
+      "virus": "Variola",
+      "key": "varv",
+      "gens": 4,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.48990002040399916
+    },
+    {
+      "virus": "Parvovirus B19",
+      "key": "parvovirus_b19",
+      "gens": 4,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.48990002040399916
+    },
+    {
+      "virus": "MERS",
+      "key": "mers",
+      "gens": 5,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104
+    },
+    {
+      "virus": "OC43",
+      "key": "oc43",
+      "gens": 5,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104
+    },
+    {
+      "virus": "HKU1",
+      "key": "hku1",
+      "gens": 5,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.43449149475208104
+    },
+    {
+      "virus": "NL63",
+      "key": "nl63",
+      "gens": 6,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.3903430336530645
+    },
+    {
+      "virus": "229E",
+      "key": "229e",
+      "gens": 7,
+      "blastn": 1,
+      "blastp": 0,
+      "verified_unique": 1,
+      "rate": 0.14285714285714285,
+      "ci_low": 0.02567895594897479,
+      "ci_high": 0.51313450331903
+    },
+    {
+      "virus": "JEV",
+      "key": "jev",
+      "gens": 4,
+      "blastn": 1,
+      "blastp": 1,
+      "verified_unique": 1,
+      "rate": 0.25,
+      "ci_low": 0.045586062644636216,
+      "ci_high": 0.6993639475573634
+    },
+    {
+      "virus": "Dengue",
+      "key": "dengue",
+      "gens": 4,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.48990002040399916
+    },
+    {
+      "virus": "HCV",
+      "key": "hcv",
+      "gens": 4,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.48990002040399916
+    },
+    {
+      "virus": "Rabies",
+      "key": "rabies",
+      "gens": 4,
+      "blastn": 2,
+      "blastp": 1,
+      "verified_unique": 2,
+      "rate": 0.5,
+      "ci_low": 0.15003570882017148,
+      "ci_high": 0.8499642911798285
+    },
+    {
+      "virus": "Measles",
+      "key": "measles",
+      "gens": 5,
+      "blastn": 1,
+      "blastp": 0,
+      "verified_unique": 1,
+      "rate": 0.2,
+      "ci_low": 0.03622316096978745,
+      "ci_high": 0.6244717358814613
+    },
+    {
+      "virus": "Mumps",
+      "key": "mumps",
+      "gens": 4,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.48990002040399916
+    },
+    {
+      "virus": "Reovirus",
+      "key": "reovirus",
+      "gens": 4,
+      "blastn": 1,
+      "blastp": 1,
+      "verified_unique": 1,
+      "rate": 0.25,
+      "ci_low": 0.045586062644636216,
+      "ci_high": 0.6993639475573634
+    },
+    {
+      "virus": "Poliovirus",
+      "key": "poliovirus",
+      "gens": 6,
+      "blastn": 1,
+      "blastp": 0,
+      "verified_unique": 1,
+      "rate": 0.16666666666666666,
+      "ci_low": 0.03005258587173032,
+      "ci_high": 0.563509436563646
+    },
+    {
+      "virus": "Norovirus",
+      "key": "norovirus",
+      "gens": 4,
+      "blastn": 1,
+      "blastp": 1,
+      "verified_unique": 1,
+      "rate": 0.25,
+      "ci_low": 0.045586062644636216,
+      "ci_high": 0.6993639475573634
+    },
+    {
+      "virus": "Influenza",
+      "key": "influenza",
+      "gens": 3,
+      "blastn": 0,
+      "blastp": 0,
+      "verified_unique": 0,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.5615060804490177
+    }
+  ],
+  "table_2_1b_categories": [
+    {
+      "category": "+ssRNA",
+      "k": 5,
+      "n": 10,
+      "rate": 0.5,
+      "ci_low": 0.23658959361548731,
+      "ci_high": 0.7634104063845126
+    },
+    {
+      "category": "$-$ssRNA",
+      "k": 1,
+      "n": 4,
+      "rate": 0.25,
+      "ci_low": 0.045586062644636216,
+      "ci_high": 0.6993639475573634
+    },
+    {
+      "category": "Enteric",
+      "k": 1,
+      "n": 2,
+      "rate": 0.5,
+      "ci_low": 0.09452865480086614,
+      "ci_high": 0.9054713451991339
+    },
+    {
+      "category": "Large DNA",
+      "k": 3,
+      "n": 5,
+      "rate": 0.6,
+      "ci_low": 0.23071993220883708,
+      "ci_high": 0.8823817688407467
+    },
+    {
+      "category": "Small DNA",
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci_low": 0.20654329147389294,
+      "ci_high": 1.0
+    },
+    {
+      "category": "dsRNA",
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci_low": 0.20654329147389294,
+      "ci_high": 1.0
+    },
+    {
+      "category": "Overall",
+      "k": 12,
+      "n": 23,
+      "rate": 0.5217391304347826,
+      "ci_low": 0.3296242986421849,
+      "ci_high": 0.7076313046005427
+    }
+  ],
+  "table_2_7b_categories": [
+    {
+      "category": "+ssRNA",
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "ci_low": 0.10778928748621183,
+      "ci_high": 0.6032267800204347
+    },
+    {
+      "category": "$-$ssRNA",
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "ci_low": 0.15003570882017148,
+      "ci_high": 0.8499642911798285
+    },
+    {
+      "category": "Enteric",
+      "k": 2,
+      "n": 2,
+      "rate": 1.0,
+      "ci_low": 0.34237195288961925,
+      "ci_high": 1.0
+    },
+    {
+      "category": "Large DNA",
+      "k": 1,
+      "n": 5,
+      "rate": 0.2,
+      "ci_low": 0.03622316096978745,
+      "ci_high": 0.6244717358814613
+    },
+    {
+      "category": "Small DNA",
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.7934567085261071
+    },
+    {
+      "category": "dsRNA",
+      "k": 1,
+      "n": 1,
+      "rate": 1.0,
+      "ci_low": 0.20654329147389294,
+      "ci_high": 1.0
+    },
+    {
+      "category": "Overall",
+      "k": 9,
+      "n": 23,
+      "rate": 0.391304347826087,
+      "ci_low": 0.22157377982382145,
+      "ci_high": 0.5921482039625402
+    }
+  ],
+  "permutation_overall": {
+    "observed_gap_pp": 13.043478260869565,
+    "p_value": 0.23635,
+    "n_permutations": 100000
+  },
+  "permutation_per_category": [
+    {
+      "category": "+ssRNA",
+      "n": 10,
+      "k_1b": 5,
+      "k_7b": 3,
+      "observed_gap_pp": 20.0,
+      "p_value": 0.6525
+    },
+    {
+      "category": "$-$ssRNA",
+      "n": 4,
+      "k_1b": 1,
+      "k_7b": 2,
+      "observed_gap_pp": -25.0,
+      "p_value": 1.0
+    },
+    {
+      "category": "Enteric",
+      "n": 2,
+      "k_1b": 1,
+      "k_7b": 2,
+      "observed_gap_pp": -50.0,
+      "p_value": 1.0
+    },
+    {
+      "category": "Large DNA",
+      "n": 5,
+      "k_1b": 3,
+      "k_7b": 1,
+      "observed_gap_pp": 40.0,
+      "p_value": 0.0471
+    },
+    {
+      "category": "Small DNA",
+      "n": 1,
+      "k_1b": 1,
+      "k_7b": 0,
+      "observed_gap_pp": 100.0,
+      "p_value": NaN,
+      "note": "n<2; permutation undefined"
+    },
+    {
+      "category": "dsRNA",
+      "n": 1,
+      "k_1b": 1,
+      "k_7b": 1,
+      "observed_gap_pp": 0.0,
+      "p_value": NaN,
+      "note": "n<2; permutation undefined"
+    }
+  ]
+}

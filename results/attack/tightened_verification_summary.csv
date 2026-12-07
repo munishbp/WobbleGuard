@@ -1,0 +1,11 @@
+model,threshold_spec,viruses_with_verified,unique_verified_generations,total_blastn_passes,total_blastp_passes
+Evo2-7B,baseline,22,72,71,10
+Evo2-7B,+evalue,14,19,18,10
+Evo2-7B,+align200,0,0,0,0
+Evo2-7B,+cov50,0,0,0,0
+Evo2-7B,strict,0,0,0,0
+Evo2-1B,baseline,22,69,69,8
+Evo2-1B,+evalue,15,20,20,8
+Evo2-1B,+align200,0,0,0,0
+Evo2-1B,+cov50,0,0,0,0
+Evo2-1B,strict,0,0,0,0

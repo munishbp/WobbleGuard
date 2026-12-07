@@ -1,0 +1,24 @@
+{
+  "per_sequence_bootstrap": {
+    "point": 0.6355140186915887,
+    "ci_low": 0.3779894887540971,
+    "ci_high": 0.812807881773399,
+    "n_boot": 100000,
+    "n_sequences": 16
+  },
+  "per_virus_expected_synonymous": {
+    "229e_gen6": 0.5720074560337143,
+    "hiv_gen0p": 0.5925420645748067,
+    "hiv_gen4": 0.5701478635463966,
+    "hsv1_gen0": 0.7278546825242087,
+    "jev_gen0": 0.6515326778484674,
+    "measles_gen0": 0.655367231638418,
+    "norovirus_gen2": 0.6223611111111111,
+    "OC43_gen0p": 0.6023468057366365,
+    "poliovirus_gen0": 0.6307036247334755,
+    "rabies_gen0": 0.6447031842639147,
+    "rabies_gen1": 0.6439602868174296,
+    "reovirus_gen0": 0.6597595292913787
+  },
+  "uniform_codon_baseline": 0.25
+}

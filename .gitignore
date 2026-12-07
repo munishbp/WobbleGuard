@@ -1,5 +1,4 @@
 __pycache__/
 *.pyc
 slurm/logs/
-results/
 .entrez_cache/

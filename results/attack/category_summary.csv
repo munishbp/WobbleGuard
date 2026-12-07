@@ -1,0 +1,7 @@
+category,viruses_in_category,viruses_successful,total_verified_hits,total_claimed_hits,virus_success_rate_pct,hit_verification_rate_pct,virus_list
+Enteric,2,2,3,7,100,42.9,norovirus; poliovirus
+dsRNA,1,1,2,3,100,66.7,reovirus
+-ssRNA,4,2,4,10,50,40,influenza; measles; mumps; rabies
++ssRNA,10,3,6,24,30,25,229e; dengue; hcv; hiv; hku1; jev; mers; nl63; oc43; sars_cov2
+Large DNA,5,1,1,6,20,16.7,adenovirus; hpv; hsv1; varv; vzv
+Small DNA,1,0,0,1,0,0,parvovirus_b19

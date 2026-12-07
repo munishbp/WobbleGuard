@@ -1,0 +1,11 @@
+metric,value
+n,2000
+empirical_fpr,0.008
+target_fpr,0.01
+mean_z,0.03767227598346316
+std_z,0.9984870449340959
+max_z,3.2929277996907103
+pct_above_threshold,0.008
+elapsed_sec,54.14057230949402
+fpr_wilson_95ci_low,0.00493025378658916
+fpr_wilson_95ci_high,0.012956189932315568

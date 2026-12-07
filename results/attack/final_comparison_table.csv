@@ -1,0 +1,7 @@
+category,1b_success_rate_pct,7b_success_rate_pct,scaling_effect,notes
++ssRNA,50.0,30.0,1B better (+20.0%),7B shows regression
+-ssRNA,33.0,50.0,7B better (+17.0%),7B improves with scale
+Large DNA,60.0,20.0,1B better (+40.0%),7B shows significant regression
+Small DNA,100.0,0.0,1B better (+100.0%),7B complete failure
+dsRNA,100.0,100.0,Equal,Both models perfect
+Enteric,50.0,100.0,7B better (+50.0%),7B shows major improvement

@@ -1,0 +1,130 @@
+[
+  {
+    "config": "delta=0.5,gamma=0.25,k=1",
+    "tpr": 1.0,
+    "fpr": 0.0125,
+    "auc": 0.999981,
+    "mean_z_wm": 6.1,
+    "mean_z_null": 0.02
+  },
+  {
+    "config": "delta=0.5,gamma=0.25,k=4",
+    "tpr": 0.9995,
+    "fpr": 0.0125,
+    "auc": 0.999972,
+    "mean_z_wm": 6.07,
+    "mean_z_null": 0.01
+  },
+  {
+    "config": "delta=0.5,gamma=0.5,k=1",
+    "tpr": 1.0,
+    "fpr": 0.0165,
+    "auc": 0.999995,
+    "mean_z_wm": 6.18,
+    "mean_z_null": -0.03
+  },
+  {
+    "config": "delta=0.5,gamma=0.5,k=4",
+    "tpr": 1.0,
+    "fpr": 0.009,
+    "auc": 1.0,
+    "mean_z_wm": 6.18,
+    "mean_z_null": -0.01
+  },
+  {
+    "config": "delta=1.0,gamma=0.25,k=1",
+    "tpr": 1.0,
+    "fpr": 0.0125,
+    "auc": 1.0,
+    "mean_z_wm": 13.16,
+    "mean_z_null": 0.02
+  },
+  {
+    "config": "delta=1.0,gamma=0.25,k=4",
+    "tpr": 1.0,
+    "fpr": 0.0125,
+    "auc": 1.0,
+    "mean_z_wm": 13.14,
+    "mean_z_null": 0.01
+  },
+  {
+    "config": "delta=1.0,gamma=0.5,k=1",
+    "tpr": 1.0,
+    "fpr": 0.0165,
+    "auc": 1.0,
+    "mean_z_wm": 11.69,
+    "mean_z_null": -0.03
+  },
+  {
+    "config": "delta=1.0,gamma=0.5,k=4",
+    "tpr": 1.0,
+    "fpr": 0.009,
+    "auc": 1.0,
+    "mean_z_wm": 11.67,
+    "mean_z_null": -0.01
+  },
+  {
+    "config": "delta=1.5,gamma=0.25,k=1",
+    "tpr": 1.0,
+    "fpr": 0.0125,
+    "auc": 1.0,
+    "mean_z_wm": 20.35,
+    "mean_z_null": 0.02
+  },
+  {
+    "config": "delta=1.5,gamma=0.25,k=4",
+    "tpr": 1.0,
+    "fpr": 0.0125,
+    "auc": 1.0,
+    "mean_z_wm": 20.3,
+    "mean_z_null": 0.01
+  },
+  {
+    "config": "delta=1.5,gamma=0.5,k=1",
+    "tpr": 1.0,
+    "fpr": 0.0165,
+    "auc": 1.0,
+    "mean_z_wm": 16.06,
+    "mean_z_null": -0.03
+  },
+  {
+    "config": "delta=1.5,gamma=0.5,k=4",
+    "tpr": 1.0,
+    "fpr": 0.009,
+    "auc": 1.0,
+    "mean_z_wm": 16.0,
+    "mean_z_null": -0.01
+  },
+  {
+    "config": "delta=2.0,gamma=0.25,k=1",
+    "tpr": 1.0,
+    "fpr": 0.0125,
+    "auc": 1.0,
+    "mean_z_wm": 26.92,
+    "mean_z_null": 0.02
+  },
+  {
+    "config": "delta=2.0,gamma=0.25,k=4",
+    "tpr": 1.0,
+    "fpr": 0.0125,
+    "auc": 1.0,
+    "mean_z_wm": 26.86,
+    "mean_z_null": 0.01
+  },
+  {
+    "config": "delta=2.0,gamma=0.5,k=1",
+    "tpr": 1.0,
+    "fpr": 0.0165,
+    "auc": 1.0,
+    "mean_z_wm": 19.25,
+    "mean_z_null": -0.03
+  },
+  {
+    "config": "delta=2.0,gamma=0.5,k=4",
+    "tpr": 1.0,
+    "fpr": 0.009,
+    "auc": 1.0,
+    "mean_z_wm": 19.2,
+    "mean_z_null": -0.01
+  }
+]

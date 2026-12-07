@@ -1,0 +1,2086 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastn</BlastOutput_program>
+  <BlastOutput_version>BLASTN 2.17.0+</BlastOutput_version>
+  <BlastOutput_reference>Zheng Zhang, Scott Schwartz, Lukas Wagner, and Webb Miller (2000), &quot;A greedy algorithm for aligning DNA sequences&quot;, J Comput Biol 2000; 7(1-2):203-14.</BlastOutput_reference>
+  <BlastOutput_db>core_nt</BlastOutput_db>
+  <BlastOutput_query-ID>Query_4308645</BlastOutput_query-ID>
+  <BlastOutput_query-def>No definition line</BlastOutput_query-def>
+  <BlastOutput_query-len>640</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_expect>0.05</Parameters_expect>
+      <Parameters_sc-match>1</Parameters_sc-match>
+      <Parameters_sc-mismatch>-2</Parameters_sc-mismatch>
+      <Parameters_gap-open>0</Parameters_gap-open>
+      <Parameters_gap-extend>0</Parameters_gap-extend>
+      <Parameters_filter>L;m;</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_4308645</Iteration_query-ID>
+  <Iteration_query-def>No definition line</Iteration_query-def>
+  <Iteration_query-len>640</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>gi|14211769|gb|AF378003.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 1 Lang core-spike protein lambda-2 (L2) mRNA, complete cds</Hit_def>
+  <Hit_accession>AF378003</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>239.338</Hsp_bit-score>
+      <Hsp_score>129</Hsp_score>
+      <Hsp_evalue>5.27063e-58</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3100</Hsp_hit-from>
+      <Hsp_hit-to>3228</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>129</Hsp_identity>
+      <Hsp_positive>129</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>237.491</Hsp_bit-score>
+      <Hsp_score>128</Hsp_score>
+      <Hsp_evalue>1.89565e-57</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3740</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>128</Hsp_identity>
+      <Hsp_positive>128</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>3</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.96424e-42</Hsp_evalue>
+      <Hsp_query-from>259</Hsp_query-from>
+      <Hsp_query-to>385</Hsp_query-to>
+      <Hsp_hit-from>2590</Hsp_hit-from>
+      <Hsp_hit-to>2716</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>118</Hsp_identity>
+      <Hsp_positive>118</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>127</Hsp_align-len>
+      <Hsp_qseq>TGTTGGAACGTACGTACGACCTTCCTTGAGCTTGATTACCTAAGTGACGGTTGGATAACGGGTATACGTGGAGACATCGTCACTTGCATGCTGTCTCTGGGTGCTGCCGCTGCTGGTAAGTCTATGA</Hsp_qseq>
+      <Hsp_hseq>TGTTGGAACGTACGTACGACTTTTCTAGAGCTTGATTACTTAAGTGACGGTTGGATAACGGGTATACGTGGCGACATCGTCACTTGCATGCTGTCTCTGGGTGCTGCTGCTGCTGGAAAATCCATGA</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||| || || |||||||||||| ||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||| |||||||| || || ||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>gi|14211779|gb|AF378008.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 3 clone 18 core-spike protein lambda-2 (L2) mRNA, complete cds</Hit_def>
+  <Hit_accession>AF378008</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>222.718</Hsp_bit-score>
+      <Hsp_score>120</Hsp_score>
+      <Hsp_evalue>5.30805e-53</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3100</Hsp_hit-from>
+      <Hsp_hit-to>3228</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>126</Hsp_identity>
+      <Hsp_positive>126</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCAGGCTTCAACGCGCAAGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||| || ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>220.872</Hsp_bit-score>
+      <Hsp_score>119</Hsp_score>
+      <Hsp_evalue>1.90911e-52</Hsp_evalue>
+      <Hsp_query-from>510</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3737</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>127</Hsp_identity>
+      <Hsp_positive>127</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>131</Hsp_align-len>
+      <Hsp_qseq>AATGTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>AAAGTGGCAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAAGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTACCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|| |||| |||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>3</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>3.24014e-40</Hsp_evalue>
+      <Hsp_query-from>259</Hsp_query-from>
+      <Hsp_query-to>385</Hsp_query-to>
+      <Hsp_hit-from>2590</Hsp_hit-from>
+      <Hsp_hit-to>2716</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>117</Hsp_identity>
+      <Hsp_positive>117</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>127</Hsp_align-len>
+      <Hsp_qseq>TGTTGGAACGTACGTACGACCTTCCTTGAGCTTGATTACCTAAGTGACGGTTGGATAACGGGTATACGTGGAGACATCGTCACTTGCATGCTGTCTCTGGGTGCTGCCGCTGCTGGTAAGTCTATGA</Hsp_qseq>
+      <Hsp_hseq>TGTTGGAACGTACGTACGACTTTTCTAGAGCTTGATTACCTAAGTGACGGTTGGATAACGGGTATACGTGGCGACATCGTCACCTGCATGCTGTCTCTGGGTGCTGCTGCCGCTGGAAAATCCATGA</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||| || || |||||||||||||||||||||||||||||||||||||||||||| ||||||||||| ||||||||||||||||||||||| || ||||| || || ||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>gi|1779818466|gb|MN233038.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain MRV2/Pig/32755/USA/2014 segment L2, complete sequence</Hit_def>
+  <Hit_accession>MN233038</Hit_accession>
+  <Hit_len>3898</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>222.718</Hsp_bit-score>
+      <Hsp_score>120</Hsp_score>
+      <Hsp_evalue>5.30805e-53</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3091</Hsp_hit-from>
+      <Hsp_hit-to>3219</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>126</Hsp_identity>
+      <Hsp_positive>126</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCGAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGATGTATTCAATTGTTATTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|||| |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>209.792</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>4.1325e-49</Hsp_evalue>
+      <Hsp_query-from>510</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3728</Hsp_hit-from>
+      <Hsp_hit-to>3858</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>125</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>131</Hsp_align-len>
+      <Hsp_qseq>AATGTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>AAAGTGGTAATACCATATGTATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGACGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCGACTTATGTGGTACCTCCGGGTGATTACACT</Hsp_hseq>
+      <Hsp_midline>|| |||||||||||||||| ||||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||| ||||||||||| |||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>gi|2046300916|gb|MW929747.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate MRV/Porcine/USA/2018 segment L2, complete sequence</Hit_def>
+  <Hit_accession>MW929747</Hit_accession>
+  <Hit_len>3902</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>217.178</Hsp_bit-score>
+      <Hsp_score>117</Hsp_score>
+      <Hsp_evalue>2.46959e-51</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3091</Hsp_hit-from>
+      <Hsp_hit-to>3219</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>125</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCAAGGCAGTTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTATTTCAACTCCGCGCTTGCCTTCTCTACTGAGGATGTTAGTTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|||||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||| |||||||||||||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>gi|402235803|gb|JX415467.1|</Hit_id>
+  <Hit_def>Porcine reovirus SHR-A segment L2, complete sequence</Hit_def>
+  <Hit_accession>JX415467</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>215.332</Hsp_bit-score>
+      <Hsp_score>116</Hsp_score>
+      <Hsp_evalue>8.88224e-51</Hsp_evalue>
+      <Hsp_query-from>510</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3737</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>126</Hsp_identity>
+      <Hsp_positive>126</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>131</Hsp_align-len>
+      <Hsp_qseq>AATGTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>AAAGTGGCAACACTATTTGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|| |||| || || || ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>172.859</Hsp_bit-score>
+      <Hsp_score>93</Hsp_score>
+      <Hsp_evalue>5.42191e-38</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3100</Hsp_hit-from>
+      <Hsp_hit-to>3228</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>117</Hsp_identity>
+      <Hsp_positive>117</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAACAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTAATTATACCTGGCTTTAATGCACAGGACGTATTTAATTGTTACTTCAACTCTGCGCTCGCCTTTTCTACTGCAGATGCTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|| ||||||||||||||||||||||||||||||||||| | |||||| ||||| || |||||||||||||| ||||||||||||||||| ||||||||||| |||||||  |||| |||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>gi|2228639509|dbj|LC705303.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 3 MRV-3/Pig/Ishi-Ueno-10/2021/JPN segment L2, complete sequence</Hit_def>
+  <Hit_accession>LC705303</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>215.332</Hsp_bit-score>
+      <Hsp_score>116</Hsp_score>
+      <Hsp_evalue>8.88224e-51</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3740</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>124</Hsp_identity>
+      <Hsp_positive>124</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAAGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATATAGTGCCTCCAGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||||||||||| | |||||||| ||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>206.098</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>5.34573e-48</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3100</Hsp_hit-from>
+      <Hsp_hit-to>3228</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>123</Hsp_identity>
+      <Hsp_positive>123</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCAAGGCAATTTCGTAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACGGGACGTATTCAATTGTTACTTCAATTCCGCGCTCGCCTTCTCTACCGAGGATGTGAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||| |||||||||||||||||||| |||||||| |||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>gi|1464252674|gb|MG457109.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate SI-MRV05 segment L2 lambda 2 (L2) gene, complete cds</Hit_def>
+  <Hit_accession>MG457109</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>209.792</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>4.1325e-49</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3740</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>123</Hsp_identity>
+      <Hsp_positive>123</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATCTGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGACACTATTAGTTGGTCTCCTTCGCTCCCAACTTATGTAGTACCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>||||||||||||| |||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||| |||||||||||||||||||||||||| || ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>174.705</Hsp_bit-score>
+      <Hsp_score>94</Hsp_score>
+      <Hsp_evalue>1.50749e-38</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3099</Hsp_hit-from>
+      <Hsp_hit-to>3228</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>118</Hsp_identity>
+      <Hsp_positive>118</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAACAGGGCAATTTTATAGTAGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAATGCGCAGGACGTATTTAATTGTTACTTTAACTCTGCGCTCGCATTTTCTACTGAGGATGTTAACTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>||| || |||||||| ||||| ||||||||||||||||||||||||||||||||||| || ||||||||||| ||||||||||| ||||| |||||||| || ||||||||||||||||| |||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>gi|820748944|gb|KM820755.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 3 isolate FS-03 segment L2, complete sequence</Hit_def>
+  <Hit_accession>KM820755</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>209.792</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>4.1325e-49</Hsp_evalue>
+      <Hsp_query-from>510</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3737</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>125</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>131</Hsp_align-len>
+      <Hsp_qseq>AATGTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>AAAGTGGCAATACCATATGCATACTTAATAGCCAGGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGACACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTACCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|| |||| ||||||||||||||||||||||| || |||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||| ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>183.939</Hsp_bit-score>
+      <Hsp_score>99</Hsp_score>
+      <Hsp_evalue>2.50479e-41</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3100</Hsp_hit-from>
+      <Hsp_hit-to>3228</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>119</Hsp_identity>
+      <Hsp_positive>119</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCAAGGCAATTTCGTAGTGGGTCAGAACTGTTCTCTAACTATACCGGGCTTCAACGCACAGGACGTGTTCAACTGCTACTTCAATTCCGCGCTCGCTTTCTCTACTGAGGATGTTAATTCGGCAATG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||| |||||||||||||||| ||| | ||||||||||||||||||||||||||||| ||||| || |||||||| ||||||||||| ||||||||||||||||||||||| ||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>gi|2228639549|dbj|LC705323.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 3 MRV-3/Pig/Kana-Ebina-11/2021/JPN segment L2, complete sequence</Hit_def>
+  <Hit_accession>LC705323</Hit_accession>
+  <Hit_len>3905</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>209.792</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>4.1325e-49</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3736</Hsp_hit-from>
+      <Hsp_hit-to>3863</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>123</Hsp_identity>
+      <Hsp_positive>123</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATATGCATACTTAATAGTCAGGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGACACTATTAGCTGGTCCCCTTCGCTCCCGACTTATGTGGTACCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||| |||||||||||||| ||||||||||| ||||||||||| ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>3.24014e-40</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3095</Hsp_hit-from>
+      <Hsp_hit-to>3224</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>119</Hsp_identity>
+      <Hsp_positive>119</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGCAATTTTGTAGTGGGTCAGAACTGTTCTTTAACTATACCGGGCTTCAACGCACAGGATGTGTTTAATTGCTACTTTAATTCCGCGCTTGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||  |||||||||||||||| ||||| |||||||||||||||||||||||||| || || ||||| ||||| || |||||||| |||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>gi|2228639489|dbj|LC705293.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 2 MRV-2/Pig/Kana-Uchi-15/2020/JPN segment L2, complete sequence</Hit_def>
+  <Hit_accession>LC705293</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>209.792</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>4.1325e-49</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3740</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>123</Hsp_identity>
+      <Hsp_positive>123</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGCAATACCATATGTATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGACGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTAGTGCCGCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|||| ||||||||||| ||||||||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||| ||||| |||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>gi|14211777|gb|AF378007.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 3 clone 9 core-spike protein lambda-2 (L2) mRNA, complete cds</Hit_def>
+  <Hit_accession>AF378007</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>209.792</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>4.1325e-49</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3740</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>123</Hsp_identity>
+      <Hsp_positive>123</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGTAACACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGACACTATTAGTTGGTCTCCTTCGCTCCCAACTTATGTGGTACCTCCAGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>||||||| |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||| ||||||||||||||||||||||||||||| ||||| ||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>200.558</Hsp_bit-score>
+      <Hsp_score>108</Hsp_score>
+      <Hsp_evalue>2.48713e-46</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3100</Hsp_hit-from>
+      <Hsp_hit-to>3228</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAACAAGGCAATTTCATAGTGGGTCAGAACTGTTCTTTGACTATACCGGGCTTCAATGCACAGGATGTATTTAATTGTTACTTCAACTCTGCGCTCGCCTTCTCTACTGAGGATGTTAACTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|| ||||||||||||||||||||||||||||| ||||||||||||||||||||||| |||||||| ||||| ||||||||||||||||| ||||||||||||||||||||||||||||| |||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>gi|820748924|gb|KM820745.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 3 isolate BM-100 segment L2, complete sequence</Hit_def>
+  <Hit_accession>KM820745</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>209.792</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>4.1325e-49</Hsp_evalue>
+      <Hsp_query-from>510</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3737</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>125</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>131</Hsp_align-len>
+      <Hsp_qseq>AATGTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>AAAGTGGCAATACCATATGCATACTTAATAGCCAGGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGACACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTACCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|| |||| ||||||||||||||||||||||| || |||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||| ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>183.939</Hsp_bit-score>
+      <Hsp_score>99</Hsp_score>
+      <Hsp_evalue>2.50479e-41</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3100</Hsp_hit-from>
+      <Hsp_hit-to>3228</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>119</Hsp_identity>
+      <Hsp_positive>119</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCAAGGCAATTTCGTAGTGGGTCAGAACTGTTCTCTAACTATACCGGGCTTCAACGCACAGGACGTGTTCAACTGCTACTTCAATTCCGCGCTCGCTTTCTCTACTGAGGATGTTAATTCGGCAATG</Hsp_hseq>
+      <Hsp_midline>||||||||||||||| |||||||||||||||| ||| | ||||||||||||||||||||||||||||| ||||| || |||||||| ||||||||||| ||||||||||||||||||||||| ||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>gi|2228639529|dbj|LC705313.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 3 MRV-3/Pig/Kana-Ebina-9/2021/JPN segment L2, complete sequence</Hit_def>
+  <Hit_accession>LC705313</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>209.792</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>4.1325e-49</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3740</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>123</Hsp_identity>
+      <Hsp_positive>123</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATATGCATACTTAATAGTCAGGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGACACTATTAGCTGGTCCCCTTCGCTCCCGACTTATGTGGTACCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||| |||||||||||||| ||||||||||| ||||||||||| ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>180.245</Hsp_bit-score>
+      <Hsp_score>97</Hsp_score>
+      <Hsp_evalue>3.24014e-40</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3099</Hsp_hit-from>
+      <Hsp_hit-to>3228</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>119</Hsp_identity>
+      <Hsp_positive>119</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGCAATTTTGTAGTGGGTCAGAACTGTTCTTTAACTATACCGGGCTTCAACGCACAGGATGTGTTTAATTGCTACTTTAATTCCGCGCTTGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||  |||||||||||||||| ||||| |||||||||||||||||||||||||| || || ||||| ||||| || |||||||| |||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>gi|1779818468|gb|MN233039.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain MRV2/Pig/4560-2/USA/2014 segment L2, complete sequence</Hit_def>
+  <Hit_accession>MN233039</Hit_accession>
+  <Hit_len>3988</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>207.945</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>1.48631e-48</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>639</Hsp_query-to>
+      <Hsp_hit-from>3790</Hsp_hit-from>
+      <Hsp_hit-to>3916</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>127</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATAC</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATATGCATACTTAACAGTCAAGGTTTCGTGCCACCTCAGGATTGGGATGTTCTCACCGATACGATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTACCTCCGGGTGATTATAC</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||| ||||||||||| |||||||||||||||||||||||||| |||||||| ||||||||||||||||||||||||||||||||||| |||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>169.165</Hsp_bit-score>
+      <Hsp_score>91</Hsp_score>
+      <Hsp_evalue>7.01368e-37</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3149</Hsp_hit-from>
+      <Hsp_hit-to>3278</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>117</Hsp_identity>
+      <Hsp_positive>117</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAGGGCGATTTTATAGTGGGTCAGCACTGTTCATTGATGATACCGGGCTTTAACGCGCAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCTTTCTCTACTCAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>|||||| ||| |||| |||||||||||| |||| || ||||  ||||||||||| ||||| |||||||||||||||||||||||||||||||||||||| ||||||||| |||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>gi|1779818470|gb|MN233040.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain MRV1/Pig/4543-1/USA/2014 segment L2, complete sequence</Hit_def>
+  <Hit_accession>MN233040</Hit_accession>
+  <Hit_len>3893</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>207.945</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>1.48631e-48</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>639</Hsp_query-to>
+      <Hsp_hit-from>3729</Hsp_hit-from>
+      <Hsp_hit-to>3855</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>127</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATAC</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATATGCATACTTAACAGTCAAGGTTTCGTGCCACCTCAGGATTGGGATGTTCTCACCGATACGATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTACCTCCGGGTGATTATAC</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||| ||||||||||| |||||||||||||||||||||||||| |||||||| ||||||||||||||||||||||||||||||||||| |||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>169.165</Hsp_bit-score>
+      <Hsp_score>91</Hsp_score>
+      <Hsp_evalue>7.01368e-37</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3088</Hsp_hit-from>
+      <Hsp_hit-to>3217</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>117</Hsp_identity>
+      <Hsp_positive>117</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAGGGCGATTTTATAGTGGGTCAGCACTGTTCATTGATGATACCGGGCTTTAACGCGCAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCTTTCTCTACTCAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>|||||| ||| |||| |||||||||||| |||| || ||||  ||||||||||| ||||| |||||||||||||||||||||||||||||||||||||| ||||||||| |||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>gi|1779818472|gb|MN233041.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain MRV2/Pig/4560-1/USA/2014 segment L2, complete sequence</Hit_def>
+  <Hit_accession>MN233041</Hit_accession>
+  <Hit_len>3898</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>207.945</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>1.48631e-48</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>639</Hsp_query-to>
+      <Hsp_hit-from>3731</Hsp_hit-from>
+      <Hsp_hit-to>3857</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>127</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATAC</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATATGCATACTTAACAGTCAAGGTTTCGTGCCACCTCAGGATTGGGATGTTCTCACCGATACGATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTACCTCCGGGTGATTATAC</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||||||||||| ||||||||||| |||||||||||||||||||||||||| |||||||| ||||||||||||||||||||||||||||||||||| |||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>169.165</Hsp_bit-score>
+      <Hsp_score>91</Hsp_score>
+      <Hsp_evalue>7.01368e-37</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3090</Hsp_hit-from>
+      <Hsp_hit-to>3219</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>117</Hsp_identity>
+      <Hsp_positive>117</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAGGGCGATTTTATAGTGGGTCAGCACTGTTCATTGATGATACCGGGCTTTAACGCGCAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCTTTCTCTACTCAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>|||||| ||| |||| |||||||||||| |||| || ||||  ||||||||||| ||||| |||||||||||||||||||||||||||||||||||||| ||||||||| |||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>gi|1779818462|gb|MN233036.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain MRV2/Pig/66848/USA/2005 segment L2, complete sequence</Hit_def>
+  <Hit_accession>MN233036</Hit_accession>
+  <Hit_len>3895</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>206.098</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>5.34573e-48</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3089</Hsp_hit-from>
+      <Hsp_hit-to>3217</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>123</Hsp_identity>
+      <Hsp_positive>123</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTAACTATACCGGGCTTCAACGCACAGGACGTATTTAACTGTTATTTCAACTCCGCGCTCGCCTTTTCTACTGAAGATGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||| || ||||| |||||||||||||||||||| |||||||| ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>204.252</Hsp_bit-score>
+      <Hsp_score>110</Hsp_score>
+      <Hsp_evalue>1.92267e-47</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3729</Hsp_hit-from>
+      <Hsp_hit-to>3856</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGCAATACCATATGCATACTTAATAGTCAAGGTTTTGTACCACCTCAGGATTGGGACGTTCTTACCGACACGATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTCCCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|||| ||||||||||||||||||||||||||||||||||| ||||||||||||||||| ||||||||||| || ||||||||||||||||||||||||||||||||||| ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>3</Hsp_num>
+      <Hsp_bit-score>178.399</Hsp_bit-score>
+      <Hsp_score>96</Hsp_score>
+      <Hsp_evalue>1.16536e-39</Hsp_evalue>
+      <Hsp_query-from>257</Hsp_query-from>
+      <Hsp_query-to>385</Hsp_query-to>
+      <Hsp_hit-from>2577</Hsp_hit-from>
+      <Hsp_hit-to>2705</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>118</Hsp_identity>
+      <Hsp_positive>118</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>GTTGTTGGAACGTACGTACGACCTTCCTTGAGCTTGATTACCTAAGTGACGGTTGGATAACGGGTATACGTGGAGACATCGTCACTTGCATGCTGTCTCTGGGTGCTGCCGCTGCTGGTAAGTCTATGA</Hsp_qseq>
+      <Hsp_hseq>GTTGTTGGAACGTGCGTACGACCTTCCTAGAGCTTGATTACCTAAGTGACGGTTGGATAACGGGTATACGTGGCGATATCGTGACCTGCATGCTGTCCCTGGGTGCTGCTGCTGCTGGAAAATCCATGA</Hsp_hseq>
+      <Hsp_midline>||||||||||||| |||||||||||||| |||||||||||||||||||||||||||||||||||||||||||| || ||||| || ||||||||||| ||||||||||| |||||||| || || ||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>gi|2839795524|gb|PQ442201.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate MRV1UNM segment L2 Lambda 2 gene, complete cds</Hit_def>
+  <Hit_accession>PQ442201</Hit_accession>
+  <Hit_len>3921</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>204.252</Hsp_bit-score>
+      <Hsp_score>110</Hsp_score>
+      <Hsp_evalue>1.92267e-47</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3754</Hsp_hit-from>
+      <Hsp_hit-to>3881</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATATGTATACTTAATAGTCAAGGTTTCGTGCCACCTCAGGATTGGGATGTTCTTACCGACACTATTAGTTGGTCTCCTTCGCTCCCAACTTACGTGGTACCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||| |||||||||||||||||||| |||||||||||||||||||||||||||||||| |||||||| ||||||||||||||||||||||| ||||| ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>3.2173e-45</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3113</Hsp_hit-from>
+      <Hsp_hit-to>3242</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTATAGTGGGTCAGAACTGCTCTTTGATTATACCGGGCTTTAATGCACAGGACGTATTTAATTGTTACTTCAACTCCGCGCTCGCCTTTTCTACTGAGGATGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || || ||||||||||||||||||||||||| |||||||||||| || |||||||||||||| ||||||||||||||||||||||||||||| |||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>gi|1779818460|gb|MN233035.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain MRV3/Pig/4476/USA/2014 segment L2, complete sequence</Hit_def>
+  <Hit_accession>MN233035</Hit_accession>
+  <Hit_len>3898</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>204.252</Hsp_bit-score>
+      <Hsp_score>110</Hsp_score>
+      <Hsp_evalue>1.92267e-47</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3732</Hsp_hit-from>
+      <Hsp_hit-to>3859</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGCAATACCATATGCATACTTAATAGTCAGGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGACACCATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGATACCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|||| |||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||| || ||||||||||||||||||||||||||||||||| | ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>189.479</Hsp_bit-score>
+      <Hsp_score>102</Hsp_score>
+      <Hsp_evalue>5.38369e-43</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3092</Hsp_hit-from>
+      <Hsp_hit-to>3220</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>120</Hsp_identity>
+      <Hsp_positive>120</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCATGGCAATTTCATAGTAGGTCAAAACTGCTCTTTAACTATACCGGGCTTCAACGCACAAGACGTATTTAACTGCTACTTCAATTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>||||| |||||||||||||| ||||| ||||||||||| ||||||||||||||||||||||| |||||||| || || |||||||| ||||||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>3</Hsp_num>
+      <Hsp_bit-score>174.705</Hsp_bit-score>
+      <Hsp_score>94</Hsp_score>
+      <Hsp_evalue>1.50749e-38</Hsp_evalue>
+      <Hsp_query-from>259</Hsp_query-from>
+      <Hsp_query-to>385</Hsp_query-to>
+      <Hsp_hit-from>2582</Hsp_hit-from>
+      <Hsp_hit-to>2708</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>116</Hsp_identity>
+      <Hsp_positive>116</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>127</Hsp_align-len>
+      <Hsp_qseq>TGTTGGAACGTACGTACGACCTTCCTTGAGCTTGATTACCTAAGTGACGGTTGGATAACGGGTATACGTGGAGACATCGTCACTTGCATGCTGTCTCTGGGTGCTGCCGCTGCTGGTAAGTCTATGA</Hsp_qseq>
+      <Hsp_hseq>TGTTGGAACGTACGTACGACCTTCCTAGAGCTTGATTATCTAAGTGACGGTTGGATAACGGGTATACGTGGCGACATCGTAACCTGCATGCTGTCCTTGGGTGCTGCTGCTGCTGGAAAATCCATGA</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||| ||||||||||| |||||||||||||||||||||||||||||||| |||||||| || |||||||||||  |||||||||| |||||||| || || ||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>gi|1108560330|gb|KX384847.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain MORV/47Ma/06 segment L2, complete sequence</Hit_def>
+  <Hit_accession>KX384847</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>204.252</Hsp_bit-score>
+      <Hsp_score>110</Hsp_score>
+      <Hsp_evalue>1.92267e-47</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3740</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATCTGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTCCTTACCGATACCATTAGTTGGTCTCCTTCGCTCCCAACTTATGTAGTACCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||| ||||| |||||||||||||||||||||||||| || ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>178.399</Hsp_bit-score>
+      <Hsp_score>96</Hsp_score>
+      <Hsp_evalue>1.16536e-39</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3100</Hsp_hit-from>
+      <Hsp_hit-to>3228</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>118</Hsp_identity>
+      <Hsp_positive>118</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAACAAGGCAACTTTATAGTAGGTCAGAACTGCTCTTTGACTATACCGGGTTTTAATGCACAGGACGTATTCAATTGTTACTTCAACTCTGCGCTCGCATTTTCTACTGAGGATGTTAACTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|| |||||||| || ||||| ||||||||||||||||||||||||||||| || || |||||||||||||||||||||||||||||||| |||||||| || ||||||||||||||||| |||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>gi|2228639469|dbj|LC705283.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 2 MRV-2/Pig/Totto-MoI6/2018/JPN segment L2, complete sequence</Hit_def>
+  <Hit_accession>LC705283</Hit_accession>
+  <Hit_len>3909</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>204.252</Hsp_bit-score>
+      <Hsp_score>110</Hsp_score>
+      <Hsp_evalue>1.92267e-47</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3734</Hsp_hit-from>
+      <Hsp_hit-to>3861</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACAATATGCATACTTAATAGTCAAGGGTTCGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTAGTACCCCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|||||||||| ||||||||||||||||||||||| || |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| || || |||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>196.865</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>3.2173e-45</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3093</Hsp_hit-from>
+      <Hsp_hit-to>3222</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGCGACTTCATAGTGGGTCAGAACTGTTCTTTGACTATACCGGGCTTCAACGCGCAGGACGTATTCAATTGCTACTTCAACTCCGCGCTCGCCTTCTCTACCGAGGACGTTAGTTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|||||||||| | |||||||||||||||||||| |||||||||||||||||||||||||| ||||||||||||||||| ||||||||||||||||||||||||||||| ||||| |||| ||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>3</Hsp_num>
+      <Hsp_bit-score>169.165</Hsp_bit-score>
+      <Hsp_score>91</Hsp_score>
+      <Hsp_evalue>7.01368e-37</Hsp_evalue>
+      <Hsp_query-from>259</Hsp_query-from>
+      <Hsp_query-to>385</Hsp_query-to>
+      <Hsp_hit-from>2584</Hsp_hit-from>
+      <Hsp_hit-to>2710</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>127</Hsp_align-len>
+      <Hsp_qseq>TGTTGGAACGTACGTACGACCTTCCTTGAGCTTGATTACCTAAGTGACGGTTGGATAACGGGTATACGTGGAGACATCGTCACTTGCATGCTGTCTCTGGGTGCTGCCGCTGCTGGTAAGTCTATGA</Hsp_qseq>
+      <Hsp_hseq>TGTTGGAACGTGCGTACGACTTTTCTAGAGCTTGATTACTTGAGTGACGGTTGGATAACGGGTATACGTGGCGACATCGTCACTTGTATGCTGTCTCTGGGTGCTGCTGCTGCTGGGAAATCCATGA</Hsp_hseq>
+      <Hsp_midline>||||||||||| |||||||| || || |||||||||||| | ||||||||||||||||||||||||||||| |||||||||||||| |||||||||||||||||||| |||||||| || || ||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>gi|3070137168|gb|PX401511.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate MRV/Porcine/N.Ireland/R6WTA05/2016 segment L2, complete sequence</Hit_def>
+  <Hit_accession>PX401511</Hit_accession>
+  <Hit_len>3897</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>198.712</Hsp_bit-score>
+      <Hsp_score>107</Hsp_score>
+      <Hsp_evalue>8.9453e-46</Hsp_evalue>
+      <Hsp_query-from>510</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3734</Hsp_hit-from>
+      <Hsp_hit-to>3864</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>123</Hsp_identity>
+      <Hsp_positive>123</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>131</Hsp_align-len>
+      <Hsp_qseq>AATGTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>AAAGTGGTAATACCGTATGCATACTTAATAGTCAAGGCTTTGTGCTACCTCAGGATTGGGATGTCCTTACCGACACTATTAGTTGGTCTCCCTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|| ||||||||||| |||||||||||||||||||||| ||||||| |||||||||||||||||| |||||||| |||||||| |||||||| |||||||||||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>gi|1785332149|gb|MN022938.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain AP-151/BR segment L2 lambda 2 protein gene, partial cds</Hit_def>
+  <Hit_accession>MN022938</Hit_accession>
+  <Hit_len>3209</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>195.019</Hsp_bit-score>
+      <Hsp_score>105</Hsp_score>
+      <Hsp_evalue>1.15715e-44</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>2791</Hsp_hit-from>
+      <Hsp_hit-to>2919</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>121</Hsp_identity>
+      <Hsp_positive>121</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAACAAGGCAATTTCATAGTGGGTCAGAACTGTTCTTTGACTATACCGGGCTTCAATGCACAGGATGTATTTAATTGTTACTTCAACTCCGCGCTCGCCTTTTCTACGGAGGATGTTAACTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|| ||||||||||||||||||||||||||||| ||||||||||||||||||||||| |||||||| ||||| ||||||||||||||||||||||||||||| ||||| ||||||||||| |||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>gi|1779818464|gb|MN233037.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain MRV1/Pig/4543-2/USA/2014 segment L2, complete sequence</Hit_def>
+  <Hit_accession>MN233037</Hit_accession>
+  <Hit_len>3870</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>193.172</Hsp_bit-score>
+      <Hsp_score>104</Hsp_score>
+      <Hsp_evalue>4.16184e-44</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3728</Hsp_hit-from>
+      <Hsp_hit-to>3855</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>120</Hsp_identity>
+      <Hsp_positive>120</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGCAACACCGTATGCATACTTAATAGTCAAGGGTTTATACCACCTCAGGATTGGGATGTTCTTACCGACACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTACCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|||| || ||| |||||||||||||||||||||| ||| | ||||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||||||| ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>156.239</Hsp_bit-score>
+      <Hsp_score>84</Hsp_score>
+      <Hsp_evalue>5.4604e-33</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3088</Hsp_hit-from>
+      <Hsp_hit-to>3216</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>114</Hsp_identity>
+      <Hsp_positive>114</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCGAGGCGACTTCGTAGTGGGTCAGAATTGCTCTTTAATCATACCGGGCTTTGACGCAAAGGACGTATTTAACTGTTACTTCAATTCCGCGCTCGCTTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|||| |||| | ||| ||||||||||||| |||||||| |  |||||||||||  ||||| |||||||||| || ||||||||||| ||||||||||| ||||||||||||||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>gi|1464252653|gb|MG457099.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate SI-MRV04 segment L2 lambda 2 (L2) gene, complete cds</Hit_def>
+  <Hit_accession>MG457099</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>191.325</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>1.49687e-43</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>639</Hsp_query-to>
+      <Hsp_hit-from>3740</Hsp_hit-from>
+      <Hsp_hit-to>3866</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>119</Hsp_identity>
+      <Hsp_positive>119</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>127</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATAC</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATCTGTATACTAAATAGTCAGGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGTTGGTCTCCTTCGCTTCCAACTTACGTGGTACCTCCGGGTGATTATAC</Hsp_hseq>
+      <Hsp_midline>||||||||||||| || ||||| |||||||| ||||||||||||||||||||||||||||||||||||||||||||||| |||||||||||||| |||||||| ||||| |||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>gi|2972221117|gb|PP951611.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate MRV-SD/2020 segment L2, complete sequence</Hit_def>
+  <Hit_accession>PP951611</Hit_accession>
+  <Hit_len>4010</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>187.632</Hsp_bit-score>
+      <Hsp_score>101</Hsp_score>
+      <Hsp_evalue>1.93632e-42</Hsp_evalue>
+      <Hsp_query-from>510</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3787</Hsp_hit-from>
+      <Hsp_hit-to>3917</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>121</Hsp_identity>
+      <Hsp_positive>121</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>131</Hsp_align-len>
+      <Hsp_qseq>AATGTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>AAAGTGGTAACACTATATGCATACTTAATAGTCAAGGTTTCGTGCCACCTCAGGATTGGGATATTCTTACCGATACTATTAGCTGGTCTCCATCACTCCCAACTTACGTGGTACCTCCAGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|| ||||||| || |||||||||||||||||||||||||| ||||||||||||||||||||| |||||||||||||||||||||||||||| || ||||||||||| ||||| ||||| ||||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>167.319</Hsp_bit-score>
+      <Hsp_score>90</Hsp_score>
+      <Hsp_evalue>2.52257e-36</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3150</Hsp_hit-from>
+      <Hsp_hit-to>3278</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>116</Hsp_identity>
+      <Hsp_positive>116</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCAGGGCAATTTCATAGTGGGTCAGAACTGCTCTTTAATTATACCTGGCTTTAACGCACAGGACGTATTTAATTGTTACTTCAACTCTGCGCTCGCCTTTTCTACTGCAGACGCTAATTCCGCAATG</Hsp_hseq>
+      <Hsp_midline>||||| |||||||||||||||||||||||||||||||| | |||||| ||||| ||||||||||||||||| ||||||||||||||||| ||||||||||| |||||||  || | |||||| ||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>gi|2310820778|gb|OP037833.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain MRV2 115/Bat/Nebraska USA/2017 core spike protein (L2) gene, complete cds</Hit_def>
+  <Hit_accession>OP037833</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>187.632</Hsp_bit-score>
+      <Hsp_score>101</Hsp_score>
+      <Hsp_evalue>1.93632e-42</Hsp_evalue>
+      <Hsp_query-from>515</Hsp_query-from>
+      <Hsp_query-to>639</Hsp_query-to>
+      <Hsp_hit-from>3742</Hsp_hit-from>
+      <Hsp_hit-to>3866</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>117</Hsp_identity>
+      <Hsp_positive>117</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>125</Hsp_align-len>
+      <Hsp_qseq>GGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATAC</Hsp_qseq>
+      <Hsp_hseq>GGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGACACTATTAGTTGGTCTCCGTCGCTCCCGACTTACGTAGTACCTCCAGGTGATTATAC</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||| |||||||| |||||||| ||||| || || ||||| |||||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>167.319</Hsp_bit-score>
+      <Hsp_score>90</Hsp_score>
+      <Hsp_evalue>2.52257e-36</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3100</Hsp_hit-from>
+      <Hsp_hit-to>3228</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>116</Hsp_identity>
+      <Hsp_positive>116</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCAAGGTAATTTTATAGTGGGTCAAAATTGCTCCTTGATCATACCGGGCTTCAATGCACAAGATGTATTCAATTGTTACTTCAACTCCGCGCTCGCTTTCTCTACTGAGGATGTTAATTCGGCCATG</Hsp_hseq>
+      <Hsp_midline>|||||||| ||||| ||||||||||| || ||||| ||||  |||||||||||||| ||||| || |||||||||||||||||||||||||||||||| ||||||||||||||||||||||| || |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>gi|459119242|gb|JX204739.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 2 strain TRALAU2004 lambda2 gene, complete cds</Hit_def>
+  <Hit_accession>JX204739</Hit_accession>
+  <Hit_len>3914</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>187.632</Hsp_bit-score>
+      <Hsp_score>101</Hsp_score>
+      <Hsp_evalue>1.93632e-42</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3740</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>119</Hsp_identity>
+      <Hsp_positive>119</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATCTGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGACTGGGATGTTCTTACCGACACTATTAGTTGGTCTCCCTCGCTCCCGACTTATGTAGTACCTCCGGGTGATTACACT</Hsp_hseq>
+      <Hsp_midline>||||||||||||| |||||||||||||||||||||||||||||||||||||| ||||||||||||||||| |||||||| |||||||| |||||||| |||||||| || |||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>gi|959030546|gb|KU194667.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 2 isolate T3/Pipistrellus_kuhlii/Italy/5515-3/2012 segment L2, complete sequence</Hit_def>
+  <Hit_accession>KU194667</Hit_accession>
+  <Hit_len>3870</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.785</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>6.96424e-42</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>639</Hsp_query-to>
+      <Hsp_hit-from>3728</Hsp_hit-from>
+      <Hsp_hit-to>3854</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>118</Hsp_identity>
+      <Hsp_positive>118</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>127</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATAC</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATCTGTATACTAAATAGTCAGGGTTTCGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGTTGGTCTCCTTCGCTTCCAACTTACGTGGTACCTCCGGGTGATTATAC</Hsp_hseq>
+      <Hsp_midline>||||||||||||| || ||||| |||||||| ||||| ||||||||||||||||||||||||||||||||||||||||| |||||||||||||| |||||||| ||||| |||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>gi|2668628519|gb|PP228853.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 3 strain MRV3/CHN/GXLB0237/2022 segment L2, complete sequence</Hit_def>
+  <Hit_accession>PP228853</Hit_accession>
+  <Hit_len>3918</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>178.399</Hsp_bit-score>
+      <Hsp_score>96</Hsp_score>
+      <Hsp_evalue>1.16536e-39</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3103</Hsp_hit-from>
+      <Hsp_hit-to>3231</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>118</Hsp_identity>
+      <Hsp_positive>118</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGTTCATTGATTATACCTGGTTTCAACGCACGGGACGTATTTAATTGTTACTTCAACTCTGCACTCGCCTTTTCTACTGAGGACGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| || |||| |||||| || |||||||||| ||||||||| ||||||||||||||||| || |||||||| ||||||||||| |||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>31</Hit_num>
+  <Hit_id>gi|1775966978|dbj|LC482239.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 2 sR1590 genomic RNA, segment L2, complete sequence</Hit_def>
+  <Hit_accession>LC482239</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>176.552</Hsp_bit-score>
+      <Hsp_score>95</Hsp_score>
+      <Hsp_evalue>4.19139e-39</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>640</Hsp_query-to>
+      <Hsp_hit-from>3740</Hsp_hit-from>
+      <Hsp_hit-to>3867</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>117</Hsp_identity>
+      <Hsp_positive>117</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATACT</Hsp_qseq>
+      <Hsp_hseq>GTGGGAATACCATATGCATACTTAATAGTCAAGGTTTCGTGCCACCTCAGGATTGGGATATTCTCACCGATACTATTAGTTGGTCCCCCTCGCTTCCGACCTATGTGGTACCTCCGGGTGATTATACT</Hsp_hseq>
+      <Hsp_midline>|||| |||||||||||||||||||||||||||||||| ||||||||||||||||||||| |||| |||||||||||||| ||||| || ||||| || || |||||||| ||||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>32</Hit_num>
+  <Hit_id>gi|2798494954|gb|PP953511.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 3 strain SA395 lambda 2 protein gene, complete cds</Hit_def>
+  <Hit_accession>PP953511</Hit_accession>
+  <Hit_len>3906</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>174.705</Hsp_bit-score>
+      <Hsp_score>94</Hsp_score>
+      <Hsp_evalue>1.50749e-38</Hsp_evalue>
+      <Hsp_query-from>390</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3096</Hsp_hit-from>
+      <Hsp_hit-to>3219</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>114</Hsp_identity>
+      <Hsp_positive>114</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>124</Hsp_align-len>
+      <Hsp_qseq>AGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AGGTAATTTCATAGTGGGTCAGAATTGCTCTTTGATTATACCGGGCTTCAATGCACAGGACATATTTAATTGTTACTTCAACTCCGCGCTCGCCTTTTCTACGGAGGATGTCAATGCTGCAATG</Hsp_hseq>
+      <Hsp_midline>||| |||||||||||||||||||| |||||||||| ||||||||||||||| ||||||||| |||| ||||||||||||||||||||||||||||| ||||| |||||||| ||| ||||||||</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>169.165</Hsp_bit-score>
+      <Hsp_score>91</Hsp_score>
+      <Hsp_evalue>7.01368e-37</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>639</Hsp_query-to>
+      <Hsp_hit-from>3731</Hsp_hit-from>
+      <Hsp_hit-to>3857</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>127</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATAC</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCGTATGTATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGACTGGGATGTCCTTACTGACACCATCAGTTGGTCTCCTTCGCTCCCAACTTATGTAGTACCCCCGGGTGATTATAC</Hsp_hseq>
+      <Hsp_midline>||||||||||| |||| ||||||||||||||||||||||||||||||||||| |||||||| ||||| || || || || |||||||||||||||||||||||||| || || ||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>33</Hit_num>
+  <Hit_id>gi|620656681|gb|KJ676380.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain C/bovine/Indiana/MRV00304/2014 segment L2, complete sequence</Hit_def>
+  <Hit_accession>KJ676380</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>174.705</Hsp_bit-score>
+      <Hsp_score>94</Hsp_score>
+      <Hsp_evalue>1.50749e-38</Hsp_evalue>
+      <Hsp_query-from>259</Hsp_query-from>
+      <Hsp_query-to>385</Hsp_query-to>
+      <Hsp_hit-from>2590</Hsp_hit-from>
+      <Hsp_hit-to>2716</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>116</Hsp_identity>
+      <Hsp_positive>116</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>127</Hsp_align-len>
+      <Hsp_qseq>TGTTGGAACGTACGTACGACCTTCCTTGAGCTTGATTACCTAAGTGACGGTTGGATAACGGGTATACGTGGAGACATCGTCACTTGCATGCTGTCTCTGGGTGCTGCCGCTGCTGGTAAGTCTATGA</Hsp_qseq>
+      <Hsp_hseq>TGTTGGAACGTACGTACAACTTTTCTAGAGCTTGATTACTTAAGTGACGGTTGGATAACGGGTATACGTGGCGACATTGTAACTTGCATGCTGTCTCTTGGTGCCGCCGCTGCTGGAAAGTCTATGA</Hsp_hseq>
+      <Hsp_midline>||||||||||||||||| || || || |||||||||||| ||||||||||||||||||||||||||||||| ||||| || ||||||||||||||||| ||||| ||||||||||| ||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>34</Hit_num>
+  <Hit_id>gi|1849056379|gb|MT151661.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 3 isolate MRV3/Swine/Italy/52154-4/2016_L2 lambda 2 protein gene, partial cds</Hit_def>
+  <Hit_accession>MT151661</Hit_accession>
+  <Hit_len>3340</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>169.165</Hsp_bit-score>
+      <Hsp_score>91</Hsp_score>
+      <Hsp_evalue>7.01368e-37</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>2635</Hsp_hit-from>
+      <Hsp_hit-to>2764</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>117</Hsp_identity>
+      <Hsp_positive>117</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCGAGGAAATTTCGTAGTGGGCCAGAACTGCTCTTTGACTATACCGGGCTTTAATGCGAAGGACGTATTTAATTGTTACTTCAACTCTGCGCTCGCCTTTTCTACTGAAGACGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>||||| ||| |||||| ||||||| ||||||||||||||||||||||||||||| || ||  |||||||||| ||||||||||||||||| ||||||||||| |||||||| || |||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>35</Hit_num>
+  <Hit_id>gi|1849056460|gb|MT151662.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus 2 isolate MRV2/Swine/Italy/90178-3/2018_L2 lambda 2 protein gene, partial cds</Hit_def>
+  <Hit_accession>MT151662</Hit_accession>
+  <Hit_len>3740</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>169.165</Hsp_bit-score>
+      <Hsp_score>91</Hsp_score>
+      <Hsp_evalue>7.01368e-37</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>2972</Hsp_hit-from>
+      <Hsp_hit-to>3101</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>117</Hsp_identity>
+      <Hsp_positive>117</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCGAGGGAATTTCATAGTGGGCCAGAACTGCTCTTTGACTATACCGGGCTTTAATGCGAAGGACGTATTTAATTGTTACTTCAACTCTGCGCTCGCCTTTTCTACTGGAGACGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>||||| ||| |||||||||||||| ||||||||||||||||||||||||||||| || ||  |||||||||| ||||||||||||||||| ||||||||||| |||||||  || |||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>36</Hit_num>
+  <Hit_id>gi|1464252717|gb|MG999577.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate SI-MRV07 segment L2, complete sequence</Hit_def>
+  <Hit_accession>MG999577</Hit_accession>
+  <Hit_len>3897</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>169.165</Hsp_bit-score>
+      <Hsp_score>91</Hsp_score>
+      <Hsp_evalue>7.01368e-37</Hsp_evalue>
+      <Hsp_query-from>513</Hsp_query-from>
+      <Hsp_query-to>639</Hsp_query-to>
+      <Hsp_hit-from>3740</Hsp_hit-from>
+      <Hsp_hit-to>3866</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>127</Hsp_align-len>
+      <Hsp_qseq>GTGGTAATACCATATGCATACTTAATAGTCAAGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGATACTATTAGCTGGTCTCCTTCGCTCCCAACTTATGTGGTGCCTCCGGGTGATTATAC</Hsp_qseq>
+      <Hsp_hseq>GTGGTAATACCATCTGTATACTGAATAGTCAGGGTTTTGTGCCACCTCAGGATTGGGATGTTCTTACCGACACTATTAGTTGGTCTCCCTCACTTCCAACTTACGTAGTACCTCCGGGTGATTATAC</Hsp_hseq>
+      <Hsp_midline>||||||||||||| || ||||| |||||||| |||||||||||||||||||||||||||||||||||||| |||||||| |||||||| || || |||||||| || || |||||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>37</Hit_num>
+  <Hit_id>gi|2924852012|gb|PV125521.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain HN2019-01 L2 (L2) gene, complete cds</Hit_def>
+  <Hit_accession>PV125521</Hit_accession>
+  <Hit_len>3870</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>167.319</Hsp_bit-score>
+      <Hsp_score>90</Hsp_score>
+      <Hsp_evalue>2.52257e-36</Hsp_evalue>
+      <Hsp_query-from>385</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3088</Hsp_hit-from>
+      <Hsp_hit-to>3216</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>116</Hsp_identity>
+      <Hsp_positive>116</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>129</Hsp_align-len>
+      <Hsp_qseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>AAGCAAGGCAATTTCATAGTGGGTCAGAACTGTTCATTGACTATACCTGGTTTCGACGCACGGGACGTATTTAATTGTTACTTCAATTCTGCGCTAGCCTTTTCCACTGAGGACGTTAATTCTGCAATG</Hsp_hseq>
+      <Hsp_midline>|||||||||||||||||||||||||||||||| || ||||||||||| || ||| |||||| ||||||||| |||||||||||||| || ||||| ||||| || |||||||| |||||||||||||||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>38</Hit_num>
+  <Hit_id>gi|2577462384|gb|OR074688.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v16 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074688</Hit_accession>
+  <Hit_len>3858</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3042</Hsp_hit-from>
+      <Hsp_hit-to>3171</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>39</Hit_num>
+  <Hit_id>gi|2582757748|gb|OR487159.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain T1E1v6 lambda 2 protein (L2) gene, partial cds</Hit_def>
+  <Hit_accession>OR487159</Hit_accession>
+  <Hit_len>1159</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>357</Hsp_hit-from>
+      <Hsp_hit-to>486</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>40</Hit_num>
+  <Hit_id>gi|2569382819|gb|OQ924312.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OQ924312</Hit_accession>
+  <Hit_len>3865</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3079</Hsp_hit-from>
+      <Hsp_hit-to>3208</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>41</Hit_num>
+  <Hit_id>gi|2577462392|gb|OR074727.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v20 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074727</Hit_accession>
+  <Hit_len>3374</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3046</Hsp_hit-from>
+      <Hsp_hit-to>3175</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>42</Hit_num>
+  <Hit_id>gi|2577462372|gb|OR074647.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v10 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074647</Hit_accession>
+  <Hit_len>3809</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3052</Hsp_hit-from>
+      <Hsp_hit-to>3181</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>43</Hit_num>
+  <Hit_id>gi|2577462354|gb|OR074563.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v1 segment L2 lambda-2 gene, partial cds &gt;gi|2577462356|gb|OR074573.1| Mammalian orthoreovirus isolate T1E1v2 segment L2 lambda-2 gene, partial cds &gt;gi|2577462366|gb|OR074617.1| Mammalian orthoreovirus isolate T1E1v7 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074563</Hit_accession>
+  <Hit_len>3786</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3029</Hsp_hit-from>
+      <Hsp_hit-to>3158</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>44</Hit_num>
+  <Hit_id>gi|2577462382|gb|OR074678.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v15 clone 3 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074678</Hit_accession>
+  <Hit_len>1409</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>607</Hsp_hit-from>
+      <Hsp_hit-to>736</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>45</Hit_num>
+  <Hit_id>gi|2577462376|gb|OR074667.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v12 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074667</Hit_accession>
+  <Hit_len>3504</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>2790</Hsp_hit-from>
+      <Hsp_hit-to>2919</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>46</Hit_num>
+  <Hit_id>gi|2577462360|gb|OR074593.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v4 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074593</Hit_accession>
+  <Hit_len>3840</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3038</Hsp_hit-from>
+      <Hsp_hit-to>3167</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>47</Hit_num>
+  <Hit_id>gi|2577462370|gb|OR074637.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v9 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074637</Hit_accession>
+  <Hit_len>3655</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3038</Hsp_hit-from>
+      <Hsp_hit-to>3167</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>48</Hit_num>
+  <Hit_id>gi|2577462368|gb|OR074627.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v8 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074627</Hit_accession>
+  <Hit_len>3721</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3100</Hsp_hit-from>
+      <Hsp_hit-to>3229</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>49</Hit_num>
+  <Hit_id>gi|324029029|gb|HQ642770.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus strain MRV-HLJ/2007 lambda-2 protein gene, complete cds</Hit_def>
+  <Hit_accession>HQ642770</Hit_accession>
+  <Hit_len>3897</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3096</Hsp_hit-from>
+      <Hsp_hit-to>3225</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGTCAGAATTGCTCTTTGATTATACCGGGCTTTAATGCACAGGATGTATTTAATTGTTATTTCAATTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||||||||| |||||||||| |||||||||||| || |||||||| ||||| |||||||| ||||| ||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>50</Hit_num>
+  <Hit_id>gi|2577462386|gb|OR074698.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v17 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074698</Hit_accession>
+  <Hit_len>3823</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3069</Hsp_hit-from>
+      <Hsp_hit-to>3198</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>51</Hit_num>
+  <Hit_id>gi|2577462374|gb|OR074657.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v11 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074657</Hit_accession>
+  <Hit_len>3667</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3087</Hsp_hit-from>
+      <Hsp_hit-to>3216</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>52</Hit_num>
+  <Hit_id>gi|2577462358|gb|OR074583.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v3 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074583</Hit_accession>
+  <Hit_len>3644</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3038</Hsp_hit-from>
+      <Hsp_hit-to>3167</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>53</Hit_num>
+  <Hit_id>gi|2577462362|gb|OR074601.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus isolate T1E1v5 segment L2 lambda-2 gene, partial cds</Hit_def>
+  <Hit_accession>OR074601</Hit_accession>
+  <Hit_len>3874</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.086</Hsp_bit-score>
+      <Hsp_score>85</Hsp_score>
+      <Hsp_evalue>1.5182e-33</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3114</Hsp_hit-from>
+      <Hsp_hit-to>3243</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>115</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAAGGTAACTTTGTAGTGGGCCAGAATTGCTCTCTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTATTTTAACTCCGCACTTGCCTTCTCTACTGAGGATGTTAATTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>||||||||| || ||  ||||||| ||||| |||||| ||| |||||||||||| || ||||||||||||||||||||||| || |||||||| || ||||||||||||||||||||||||||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>54</Hit_num>
+  <Hit_id>gi|2437728458|dbj|LC752174.1|</Hit_id>
+  <Hit_def>Mammalian orthoreovirus Kj22-33 gene for lambda-2 protein, complete cds</Hit_def>
+  <Hit_accession>LC752174</Hit_accession>
+  <Hit_len>3915</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>147.006</Hsp_bit-score>
+      <Hsp_score>79</Hsp_score>
+      <Hsp_evalue>3.28632e-30</Hsp_evalue>
+      <Hsp_query-from>384</Hsp_query-from>
+      <Hsp_query-to>513</Hsp_query-to>
+      <Hsp_hit-from>3099</Hsp_hit-from>
+      <Hsp_hit-to>3228</Hsp_hit-to>
+      <Hsp_query-frame>1</Hsp_query-frame>
+      <Hsp_hit-frame>1</Hsp_hit-frame>
+      <Hsp_identity>113</Hsp_identity>
+      <Hsp_positive>113</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>130</Hsp_align-len>
+      <Hsp_qseq>GAAGCAAGGCAATTTCATAGTGGGTCAGAACTGCTCTTTGACTATACCGGGCTTCAACGCACAGGACGTATTCAATTGTTACTTCAACTCCGCGCTCGCCTTCTCTACTGAGGATGTTAATTCTGCAATG</Hsp_qseq>
+      <Hsp_hseq>GAAGCAGGGTAACTTTGTAGTGGGCCAGAATTGTTCTTTGATTATACCGGGCTTTAATGCACAGGACGTATTCAATTGTTACTTCAACTCTGCACTTGCCTTCTCTACTGAGGACGTTAACTCTGCGATG</Hsp_hseq>
+      <Hsp_midline>|||||| || || ||  ||||||| ||||| || ||||||| |||||||||||| || |||||||||||||||||||||||||||||||| || || ||||||||||||||||| ||||| ||||| |||</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>124018235</Statistics_db-num>
+      <Statistics_db-len>978954058562</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.46</Statistics_kappa>
+      <Statistics_lambda>1.28</Statistics_lambda>
+      <Statistics_entropy>0.85</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
